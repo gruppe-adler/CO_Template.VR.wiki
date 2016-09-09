@@ -1,0 +1,7 @@
+Ab dem ersten Release werden alle Updates rückwärtskompatibel sein, sofern nicht ausdrücklich erwähnt. Missionen können wie folgt auf eine neuere Version des Templates aktualisiert werden:
+
+1. Missionsordner umbenennen (z.B. `CO_myMission.Altis` --> `CO_myMission.Altis.Backup`)
+2. neue Version des Templates herunterladen und umbenennen (z.B. `CO_myMission.Altis`)
+3. die folgenden Dateien aus der alten Version (`CO_myMission.Altis.Backup`) in die neue Version (`CO_myMission.Altis`) kopieren und ggf. Existierende damit überschreiben:
+  * *mission.sqm*
+  * *USERSCRIPTS* (Ordner + Inhalt)
