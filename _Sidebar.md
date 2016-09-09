@@ -9,3 +9,5 @@ Gruppe Adler Coop Template
 
 ### Anleitung
 * [[Installation]]
+* [[missionsettings.sqf]]
+* [[loadouts.sqf]]
