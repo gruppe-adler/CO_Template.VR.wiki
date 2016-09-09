@@ -8,5 +8,5 @@ Im Missionseditor *3DEN* sind alle platzierten Objekte mit Kommentaren versehen,
 
 ## Los Geht's
 
-Die Sidebar rechts führt dich durch den gesamten Prozess.
+Die [[Anleitung]] in der Sidebar rechts führt dich durch den gesamten Prozess.
 
