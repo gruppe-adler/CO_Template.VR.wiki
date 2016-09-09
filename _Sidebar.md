@@ -4,6 +4,7 @@ Gruppe Adler Coop Template
 ===============
 
 * [[Home]]
+* [[Anleitung]]
 * [[Updates]]
 
 ### Anleitung
