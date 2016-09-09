@@ -30,3 +30,7 @@ Das Suffix *VR* sagt dem Spiel, auf welcher Karte die Mission spielt. *VR* steht
 | VT5 Suomi Finland | vt5                |
 | Bystrica          | Woodland_ACR       |
 | Zargabad          | Zargabad           |
+
+***
+
+Weiter geht's mit der [[missionsettings.sqf]].
