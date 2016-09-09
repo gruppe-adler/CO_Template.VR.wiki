@@ -8,5 +8,5 @@ Im Missionseditor *3DEN* sind alle platzierten Objekte mit Kommentaren versehen,
 
 ## Los Geht's
 
-Die Sidebar rechts führt dich durch den Arbeitsprozess mit diesem Template.
+Die Sidebar rechts führt dich durch den gesamten Prozess.
 
