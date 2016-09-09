@@ -1,4 +1,6 @@
-Das Gruppe Adler Coop Template kommt mit einer [Funktionsbibliothek](https://github.com/gruppe-adler/CO_Template.VR/tree/master/functions). 
+Das Gruppe Adler Coop Template kommt mit einer [Funktionsbibliothek](https://github.com/gruppe-adler/CO_Template.VR/tree/master/functions) unter dem Präfix *GRAD*. Beispiel:
+
+`GRAD_client_fnc_initClient`
 
 ## Funktionen
 
