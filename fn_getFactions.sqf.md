@@ -1,5 +1,3 @@
-## GRAD_conview_fnc_getFactions
-
 Sucht nach allen vorhandenen Fraktionen.
 
 ```
