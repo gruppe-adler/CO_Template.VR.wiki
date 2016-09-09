@@ -2,7 +2,7 @@ Das Gruppe Adler Coop Template kommt mit einer [Funktionsbibliothek](https://git
 
 `GRAD_client_fnc_initClient`
 
-## Funktionen
+## Funktionsübersicht
 
 #### client
 * [[fn_initClient]] : (WIP) soll dafür dienen, dass alles was für den Client vorgesehen ist dort ausgeführt wird
