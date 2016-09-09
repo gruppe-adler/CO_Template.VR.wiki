@@ -6,35 +6,35 @@ Das Gruppe Adler Coop Template kommt mit einer [Funktionsbibliothek](https://git
 * fn_initClient.sqf : (WIP) soll dafür dienen, dass alles was für den Client vorgesehen ist dort ausgeführt wird
 * fn_setClientAction.sqf : Setzt ein ACE Self InteractionMenü für das SatPhone
 
-### conview (ConfigView - Scripte SERVER/HC only)
+#### conview (ConfigView - Scripte SERVER/HC only)
 * fn_getFactionClasses.sqf : liest alle Classnames der angegebenen Fraktion aus
 * fn_getFactions.sqf : sucht nach allen vorhandenen Fraktionen
 * fn_getWeaponMagazines.sqf : sucht nach den Magazinklassen einer Waffe
 
-### creating (Spawn Scripte - WIP SERVER/HC only)
+#### creating (Spawn Scripte - WIP SERVER/HC only)
 * fn_setUnits.sqf : SpawnScript für Soldaten (funktioniert nur, wenn mission\fn_setWorkClasses.sqf ausgeführt wurde)
 
-### dial (Funktionen für Dialoge/ GUI)
+#### dial (Funktionen für Dialoge/ GUI)
 * fn_ProBar.sqf : farbiger Ladebalken (CLIENT only)
 * fn_SatPhone.sqf : sendet Text an das SatPhone (SERVER only)
 
-### geometry (CLIENT/SERVER/HC)
+#### geometry (CLIENT/SERVER/HC)
 * fn_getCircleBorderPos.sqf : Zufallsposition am Rand eines Kreises (mit Check auf Häuser,Wände,Fhz, Slope & auf Map usw)
 * fn_getCirclePos.sqf : Zufallsposition innerhalb eines Kreises (mit Check auf Häuser,Wände,Fhz, Slope & auf Map usw)
 * fn_getImpactPos.sqf : Zufallsposition innerhalb eines Kreises für Artillerie zBsp (ohne Check)
 * fn_getNumPosLine.sqf : findet je nach Abstand, Anzahl & Richtung die Positionen auf einer Linie
 * fn_getSafePos.sqf : findet eine sichere Position auf einer Kreisgrenze oder innerhalb eines Kreises
 
-### hc (Funktionen für HC und Server -> HC Kommunikation)
+#### hc (Funktionen für HC und Server -> HC Kommunikation)
 * fn_getHClients.sqf : stellt die CLientOwner ID der HC´s zur Verfügung (HC only - sollte beim Start der Mission ausgeführt werden)
 * fn_statusHClients.sqf : aktualisiert die Anzahl der Einheiten auf dem HC und stellt sie für Abfrage zur Verfügung (HC only)
 * fn_workHClients.sqf : fragt nach HC und der darauf befindlichen Einheiten und gibt entsprechend der verteilung die CLientOwner ID zurück auf der die Einheiten ausgelagert werden können ( SERVER only)
 
-### mission (WIP - SERVER / HC only)
+#### mission (WIP - SERVER / HC only)
 * fn_getWorkClasses.sqf : stellt die Anzahl der angefragten Classnames verschiedener Kategorien zur Verfügung (funktioniert nur, wenn mission\fn_setWorkClasses.sqf ausgeführt wurde)
 * fn_setWorkClasses.sqf : sortiert die Klassennamen je nach Typ einer Fraktion in verschiedene Arrays ein ( sollte zu beginn einer Mission ausgeführt werden)
 
-### spawnhelp (CLIENT/SERVER/HC)
+#### spawnhelp (CLIENT/SERVER/HC)
 * fn_checkEntities.sqf : sucht nach Entitäten in einem angegebenen Bereich
 * fn_checkHousePos.sqf : gibt alle verfügbaren Positionen in einem Haus an
 * fn_checkHouses.sqf : sucht nach Häusern in einem definierten Gebiet (Sortierung für Häuser mit Positionen möglich)
@@ -50,13 +50,13 @@ Das Gruppe Adler Coop Template kommt mit einer [Funktionsbibliothek](https://git
 * fn_nearestStreet.sqf : sucht den unmittelbar nächsten Strassenblock von einer bestimmten Position
 * fn_setDebugMarker.sqf : erstellt Pfeile als Debug Funktion zum prüfen von Spawnpositionen
 
-### system (SERVER / HC only)
+#### system (SERVER / HC only)
 * fn_addToSystem.sqf : speichert unter einer Position verschiedene Kategorien von Einheiten für weitere Verwendung
 * fn_delFromSystem.sqf : löscht die Einheiten die unter einer Position gespeichert wurden
 * fn_getForcesCalc.sqf : versucht nach Anzahl der Spieler /Bedingung die Anzahl der Feinde zu kalkulieren
 * fn_setUnitSkill.sqf : setzt den Skill einer Gruppe je nach Einstellungen in den Missionsparametern
 
-### usage (CLIENT/SERVER/HC)
+#### usage (CLIENT/SERVER/HC)
 * fn_checkNight.sqf : prüft ob es dunkel ist
 * fn_checkParachute.sqf : prüft Einheit auf einen Fallschirm und fügt diesen ggf. zu
 * fn_doService.sqf : führt einen Service bei Fahrzeugen aus (Munition,Benzin,Damage)
