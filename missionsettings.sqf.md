@@ -1,0 +1,16 @@
+In *USERSCRIPTS\missionsettings.sqf* sind die allgemeinen Missionseinstellungen definiert.
+
+### Ueber Die Mission
+Hier werden Missionsauthor, -name und -beschreibung, sowie das Vorschaubild für den Ladebildschirm festgelegt. Der Name der Mission wird beim Missionsstart erneut zusammen mit dem Gruppe-Adler Logo eingeblendet.
+Im Parameter `loadScreen` kann der Pfad zu einem selbsterstellten Ladebild angegeben werden. Für die Auflösung des Bildes sind 512x256 oder 1024x512 Pixel zu empfehlen.
+
+### Briefing
+Das Template erstellt automatisch die hier angegebenen Einträge als Briefing für alle Spieler. Soll ein Eintrag nicht erstellt werden, muss der Text zwischen den jeweiligen Anführungszeichen gelöscht werden. Beispiel: `_auftrag = "";`.
+
+### Allgemeine Einstellungen
+`_timeMultiplication` stellt den Geschwindigkeitsfaktor der in-Spiel Zeit ein. Betroffen sind hiervon nur die Umweltereignisse wie Tag-/Nachwechsel oder Wetter.  
+`_civTraffic` stellt den zufällig generierten Zivilverkehr ein bzw. aus. Ausserhalb der Sichtweite der Spieler spawnen zivile KI-Fahrzeuge mit einer zufällige Fahrtroute. Nach einer gewissen Zeit despawnen sie wieder ausserhalb der Sichtweite der Spieler.
+
+### AI Caching
+Im Template ist ein KI-Caching System enthalten, was über diese Parameter ein-/ausgeschaltet und eingestellt werden kann. Die voreingestellten Werte werden nicht in jeder Mission sinnvoll sein und sollten angepasst werden.  
+Caching bringt bessere Performance bei vielen KI-Einheiten, die nicht in direktem Kontakt mit den Spielern stehen. Diese werden vom System unsichtbar gemacht und nur noch unvollständig simuliert, um Leistung zu sparen. Caching macht nur Sinn, wenn ohne Headless Client gespielt wird, da Einheiten auf dem HC nicht gecached werden können.
