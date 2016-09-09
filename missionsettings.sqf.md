@@ -1,6 +1,6 @@
 In *USERSCRIPTS\missionsettings.sqf* sind die allgemeinen Missionseinstellungen definiert.
 
-## Ueber Die Mission
+## Über Die Mission
 Hier werden Missionsauthor, -name und -beschreibung, sowie das Vorschaubild für den Ladebildschirm festgelegt. Der Name der Mission wird beim Missionsstart erneut zusammen mit dem Gruppe-Adler Logo eingeblendet.
 Im Parameter `loadScreen` kann der Pfad zu einem selbsterstellten Ladebild angegeben werden. Für die Auflösung des Bildes sind 512x256 oder 1024x512 Pixel zu empfehlen.
 
