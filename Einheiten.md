@@ -1,6 +1,6 @@
 Weiter oben auf der Karte finden wir vorplatzierte, spielbare Einheiten für BLUFOR, OPFOR und INDEPENDENT. Die Seiten, die wir unseren Spielern nicht zur Verfügung stellen wollen, können wir ganz einfach löschen.
 
-***
+## Übersicht
 Die Einheiten bilden einen Standardzug (oben) und einige Spezialtrupps für Sonderaufgaben (links).
 
 ![](http://i.imgur.com/L2bLcwg.png)
@@ -17,7 +17,7 @@ Wir schließen jetzt die Karte und stellen fest, dass alle Einheiten das Vanilla
 
 ![](http://i.imgur.com/UidFPnQ.png)
 
-***
+## Zusätzliche Einheiten Platzieren
 Wenn wir zusätzliche Spielereinheiten platzieren wollen, müssen wir darauf achten, dass wir sie aus der richtigen Kategorie auswählen. Um Standardloadouts zu erhalten müssen nämlich Vanillaeinheiten platziert werden. Um einen neuen US Army Rifleman spielen zu können platziere ich also einen NATO Rifleman.
 
 * Blufor:         NATO >> Men
