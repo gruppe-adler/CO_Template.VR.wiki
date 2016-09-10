@@ -9,4 +9,4 @@ Im Missionseditor *3DEN* sind alle platzierten Objekte mit Kommentaren versehen,
 ## Los Geht's 
 Die Anleitung in der Sidebar rechts führt dich durch den gesamten Prozess.   
 
-[![](http://i.imgur.com/G0ZmvsF.png)](../Anleitung)
+[![](http://i.imgur.com/G0ZmvsF.png)](Anleitung)
