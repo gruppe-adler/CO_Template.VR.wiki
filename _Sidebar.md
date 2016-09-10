@@ -5,7 +5,7 @@ Gruppe Adler Coop Template
 
 * [[Home]]
 * [[Updates]]
-* [[Texteditoren]]
+* [[Texteditor]]
 * [[Headless vs. Caching]]
 
 ### [[Anleitung]]
