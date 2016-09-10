@@ -1,0 +1,16 @@
+In der Vorlage sind noch einige weitere Objekte vorplatziert, die wir für unsere Mission benutzen können. Die hier aufgeführten Objekte können mit `Strg+C` und `Strg+V` beliebig häufig kopiert und beliebig verschoben werden. Benötigen wir sie nicht, können wir sie auch problemlos löschen.
+
+## Virtual Arsenal Kiste
+Die Virtual Arsenal (VA) Kiste erlaubt es den Spielern, das virtuelle Arsenal zu öffnen und ihr Ausrüstung frei zu ändern. Welches Objekt hier verwendet wird ist egal. Wenn wir die Kiste doppelklicken finden wir im Feld *Init* eine Zeile Code:
+
+`0 = ["AmmoboxInit",[this,true]] spawn BIS_fnc_arsenal;`
+
+Diesen Code können wir in das Init-Feld jedes beliebigen Objektes kopieren um machen es damit zu einem VA Zugangspunkt.
+
+![](http://i.imgur.com/0BRUicd.png)
+
+***
+
+Schauen wir uns jetzt die Tasks und Trigger an.
+
+[![](http://i.imgur.com/G0ZmvsF.png)](Tasks)
