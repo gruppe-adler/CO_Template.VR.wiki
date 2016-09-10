@@ -12,7 +12,16 @@ Das Template erstellt automatisch die hier angegebenen Einträge als Briefing f�
 
 `_civTraffic` stellt den zufällig generierten Zivilverkehr ein bzw. aus. Ausserhalb der Sichtweite der Spieler spawnen zivile KI-Fahrzeuge mit einer zufällige Fahrtroute. Nach einer gewissen Zeit despawnen sie wieder ausserhalb der Sichtweite der Spieler.  
 
+## Respawn
 `respawnDelay` stellt die Respawnzeit ein. Dieser Eintrag ist nur dann wichtig, wenn die *ACE-Medical* Moduleinstellungen im [[3DEN-Editor]] so verändert werden, dass es möglich ist zu sterben. Ein Wert von 99999 ist effektiv Permadeath, erlaubt aber trotzdem noch *Join-In-Progress*.
+
+`_waveRespawn` stellt Wellen-Respawn ein bzw. aus. Wenn Wellen-Respawn ausgeschaltet ist, können die folgenden Einträge vernachlässigt werden.
+
+`_waveRespawnTime` stellt die Respawnzeit für eine Welle ein. Die Zeit läuft los, sobald der erste Spieler der Welle hinzugefügt wurde.
+
+`_respawnTime` stellt die Zeit ein, nach der ein toter Spieler der Welle hinzugefügt wird.
+
+`_bluforWaveSize`, `_opforWaveSize`, `_indepWaveSize` stellen die Wellengröße für die jeweilige Seite ein. Ein Wert von 0 bedeutet, dass die Wellengröße abhängig von der Spieleranzahl automatisch festgelegt wird.
 
 ## AI Caching
 Im Template ist ein KI-Caching System enthalten, was über diese Parameter ein-/ausgeschaltet und eingestellt werden kann. Die voreingestellten Werte werden nicht in jeder Mission sinnvoll sein und sollten angepasst werden.  
