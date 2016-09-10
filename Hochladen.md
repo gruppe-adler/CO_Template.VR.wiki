@@ -9,6 +9,8 @@ Mit einem Rechtklick auf unseren Missionsordner können wir über den neuen Kont
 
 `CO_MeineMission_0.1.0.Stratis.pbo`
 
+![](http://i.imgur.com/b5hdAIr.png)
+
 ## Mission hochladen
 Als nicht-Adler können wir eine Mission beitragen, indem wir sie einem der Adler zur kurzen Prüfung und zum Hochladen senden.
 
