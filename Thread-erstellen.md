@@ -76,3 +76,9 @@ SONSTIGES
 ### Kartenmaterial
 BILD: KARTE
 ```
+
+***
+
+Und das war es dann auch schon. Wir freuen uns auf Deine Coop-Mission!
+
+![](http://i.imgur.com/Fra6AW1.png)
