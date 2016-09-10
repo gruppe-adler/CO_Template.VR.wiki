@@ -7,9 +7,9 @@ BILD: BANNER
 
 ### Kurz-Info 
 COOP - PARTEI1 vs. PARTEI2
-Map: 
-Medical System: 
-Permadeath: 
+Map: MAP
+Medical System: BASIC/ADVANCED
+Permadeath: EIN/AUS
 
 ***
 
