@@ -55,6 +55,6 @@ Das bedeutet, um einen Sprengmeister mit US Army OCP Loadout als Spielerslot zur
 
 
 ***
-Schauen wir uns jetzt das [[Respawning]] an.
+Schauen wir uns jetzt die Respawnpositionen an.
 
-[![](http://i.imgur.com/G0ZmvsF.png)]()
+[![](http://i.imgur.com/G0ZmvsF.png)](Respawning)
