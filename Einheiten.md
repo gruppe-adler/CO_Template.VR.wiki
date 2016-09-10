@@ -13,7 +13,7 @@ Neu platzierte Spielereinheiten sollten wir ebenfalls mit dem Modul synchronisie
 ![](http://i.imgur.com/JK2uM6d.png)
 
 ***
-Weiter unten rechts auf der Karte sehen wir einige Zeuseinheiten, Spectatoreinheiten und die dazugehörigen Module. Diese Einheiten dürfen sich nicht im Wasser befinden! Sie geben sonst das ganze Spiel über Ertrinken-Geräusche von sich. Wenn wir nicht wissen was wir tun, sollten wir diese Einheiten nicht löschen, selbst wenn unsere Mission ohne Zeus gespielt werden soll. Es kann sonst zu Fehlern kommen.
+Weiter unten rechts auf der Karte sehen wir einige Zeuseinheiten, Spectatoreinheiten und die dazugehörigen Module. Diese Einheiten dürfen sich nicht im Wasser befinden! Sie geben sonst das ganze Spiel über Ertrinken-Geräusche von sich. Wenn wir nicht wissen was wir tun, sollten wir diese Einheiten außerdem nicht löschen, selbst wenn unsere Mission ohne Zeus gespielt werden soll. Es kann sonst zu Fehlern kommen.
 
 ![](http://i.imgur.com/3rt5QeK.png)
 
