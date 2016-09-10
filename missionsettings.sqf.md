@@ -17,4 +17,6 @@ Caching bringt bessere Performance bei vielen KI-Einheiten, die nicht in direkte
 
 ***
 
-Weiter geht's mit der [[loadouts.sqf]].
+Weiter geht's mit der Auswahl der Loadouts.
+
+[![](http://i.imgur.com/G0ZmvsF.png)](loadouts.sqf)
