@@ -73,4 +73,4 @@ Eigene Loadouts können im Ordner *loadouts* festgelegt werden. Die Dokumentatio
 
 Jetzt geht's im Missionseditor im Spiel weiter.
 
-[![](http://i.imgur.com/G0ZmvsF.png)](Module)
+[![](http://i.imgur.com/G0ZmvsF.png)](Editor)
