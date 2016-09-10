@@ -13,6 +13,11 @@ Neu platzierte Spielereinheiten sollten wir ebenfalls mit dem Modul synchronisie
 ![](http://i.imgur.com/JK2uM6d.png)
 
 ***
+Weiter unten rechts auf der Karte sehen wir einige Zeuseinheiten, Spectatoreinheiten und die dazugehörigen Module. Diese Einheiten dürfen sich nicht im Wasser befinden! Sie geben sonst das ganze Spiel über Ertrinken-Geräusche von sich. Wenn wir nicht wissen was wir tun, sollten wir diese Einheiten nicht löschen, selbst wenn unsere Mission ohne Zeus gespielt werden soll. Es kann sonst zu Fehlern kommen.
+
+![](http://i.imgur.com/3rt5QeK.png)
+
+***
 Wir schließen jetzt die Karte und stellen fest, dass alle Einheiten das Vanilla Loadout haben. Das ist ganz normal. Wenn wir in der [[loadouts.sqf]] alles richtig gemacht haben, wird das Loadout den Einheiten beim Spielstart zugewiesen.
 
 ![](http://i.imgur.com/UidFPnQ.png)
