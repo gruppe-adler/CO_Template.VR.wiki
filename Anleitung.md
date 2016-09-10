@@ -8,3 +8,7 @@ Für den zweiten Abschnitt dieser Anleitung wird ein beliebiger Texteditor benö
 2. [[loadouts.sqf]]
 
 ## 3DEN
+
+***
+
+[![](http://i.imgur.com/G0ZmvsF.png)](Installation)
