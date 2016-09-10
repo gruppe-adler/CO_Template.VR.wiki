@@ -43,6 +43,25 @@ Links
 Erzeugt einen klickbaren Link zu einem Marker. Als Parameter wird hier der Variablenname eines Markers eingegeben. Klickt man auf den Link, so bewegt sich der Kartenausschnitt animiert zur Position des angegebenen Markers.
 
 
+## Inhalt
+von [Wikipedia: Militärischer Befehl](https://de.wikipedia.org/wiki/Milit%C3%A4rischer_Befehl#Befehlsschema)
+
+* Lage
+  * Feind (Stärke, Art, Verhalten, vermutliche Absicht)
+  * Eigene Lage (Lage, Auftrag und Absicht des übergeordneten Truppenteils)
+  * Unterstellungen und Abgaben (von Truppen, bezogen auf den eigenen Truppenteil)
+* Auftrag
+  * knappe Darlegung des eigenen Auftrags
+* Durchführung
+  * Eigene Absicht mit geplanter Operationsführung
+  * Aufträge an die unterstellten Truppen (unterteilt nach Truppen / Truppeneinteilung: wer soll wo was tun?)
+  * Sicherung und Gefechtsaufklärung
+  * ABC-Abwehr
+  * Fliegerabwehr / Flugabwehr
+  * Maßnahmen zur Koordinierung (z. B. Anmarsch)
+* Einsatzunterstützung
+  * wichtige Maßnahmen und Einrichtungen der Versorgung
+
 ***
 
 Weiter geht's mit der Auswahl der Loadouts.
