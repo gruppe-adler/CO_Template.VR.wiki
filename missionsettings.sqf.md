@@ -4,9 +4,6 @@ In *USERSCRIPTS\missionsettings.sqf* sind die allgemeinen Missionseinstellungen 
 Hier werden Missionsauthor, -name und -beschreibung, sowie das Vorschaubild für den Ladebildschirm festgelegt. Der Name der Mission wird beim Missionsstart erneut zusammen mit dem Gruppe-Adler Logo eingeblendet.
 Im Parameter `loadScreen` kann der Pfad zu einem selbsterstellten Ladebild angegeben werden. Für die Auflösung des Bildes sind 512x256 oder 1024x512 Pixel zu empfehlen.
 
-## Briefing
-Das Template erstellt automatisch die hier angegebenen Einträge als Briefing für alle Spieler. Soll ein Eintrag nicht erstellt werden, muss der Text zwischen den jeweiligen Anführungszeichen gelöscht werden. Beispiel: `_auftrag = "";`.
-
 ## Allgemeine Einstellungen
 `_timeMultiplication` stellt den Geschwindigkeitsfaktor der in-Spiel Zeit ein. Betroffen sind hiervon nur die Umweltereignisse wie Tag-/Nachwechsel oder Wetter.  
 
@@ -32,6 +29,6 @@ Mehr Informationen auf der Seite [[Headless vs. Caching]]
 
 ***
 
-Weiter geht's mit der Auswahl der Loadouts.
+Weiter geht's mit dem Briefing.
 
-[![](http://i.imgur.com/G0ZmvsF.png)](loadouts.sqf)
+[![](http://i.imgur.com/G0ZmvsF.png)](briefing.sqf)
