@@ -35,4 +35,4 @@ Das Suffix *VR* sagt dem Spiel, auf welcher Karte die Mission spielt. *VR* steht
 
 Weiter geht's mit den Voreinstellungen außerhalb von 3DEN.
 
-[![](http://i.imgur.com/G0ZmvsF.png)](../missionsettings.sqf)
+[![](http://i.imgur.com/G0ZmvsF.png)](missionsettings.sqf)
