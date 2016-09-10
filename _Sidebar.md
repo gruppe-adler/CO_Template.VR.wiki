@@ -10,6 +10,7 @@ Gruppe Adler Coop Template
 * [[Installation]]
 * [[missionsettings.sqf]]
 * [[loadouts.sqf]]
+* [[Module]]
 
 ### [[Funktionen]]
 
