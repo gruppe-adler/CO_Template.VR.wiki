@@ -21,7 +21,7 @@ Das Template erstellt automatisch die hier angegebenen Einträge als Briefing f�
 
 `_respawnTime` stellt die Zeit ein, nach der ein toter Spieler der Welle hinzugefügt wird.
 
-`_bluforWaveSize`, `_opforWaveSize`, `_indepWaveSize` stellen die Wellengröße für die jeweilige Seite ein. Ein Wert von 0 bedeutet, dass die Wellengröße abhängig von der Spieleranzahl automatisch festgelegt wird.
+`_bluforWaveSize`, `_opforWaveSize`, `_indepWaveSize` stellen die Wellengröße für die jeweilige Seite ein. Ein Wert von 0 bedeutet, dass die Wellengröße abhängig von der Spieleranzahl automatisch festgelegt wird. Ein Wert von -1 bedeutet, dass der Wellen-Respawn für diese Seite deaktiviert ist.
 
 ## AI Caching
 Im Template ist ein KI-Caching System enthalten, was über diese Parameter ein-/ausgeschaltet und eingestellt werden kann. Die voreingestellten Werte werden nicht in jeder Mission sinnvoll sein und sollten angepasst werden.  
