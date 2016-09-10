@@ -13,6 +13,11 @@ Der "Seized By" Trigger löst aus, sobald BLUFOR das eingeschlossene Gebiet effe
 ## "Gebiet gesäubert" Trigger
 Der "not present" Trigger löst aus, wenn keine OPFOR Einheit mehr im Gebiet am Leben ist. Die Spieler müssen also den gesamten Triggerbereich säubern. Dieser Trigger macht zum Beispiel Sinn, wenn eine Stadt Haus für Haus geklärt werden soll.
 
+## "Objekte zerstört" Trigger
+Dieser Trigger löst aus, sobald alle mit ihm synchronisierten Objekte zerstört sind. Weitere Objekte können mit `Rechtsklick --> Connect --> Sync to` mit dem Trigger synchronisiert werden. Dieser Trigger läuft nicht über die Einstellung im *Activation* Feld, sondern über den Code im *Condition* Feld:
+
+`[] call {{if (alive _x) exitWith {false}; !alive _x} forEach (synchronizedObjects thisTrigger)}`
+
 ***
 
 Wir wissen jetzt alles, was es über das Template zu wissen gibt. Wenn wir unsere Mission fertig gebaut haben, machen wir uns daran, sie auf den Gruppe-Adler Server zu laden.
