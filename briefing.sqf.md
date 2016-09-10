@@ -33,8 +33,8 @@ wird zu:
 
 ```
 Links
-                                                     Mitte
-                                                                                                          Rechts
+                          Mitte
+                                                        Rechts
 ```
 
 ### Markerlinks
