@@ -7,6 +7,9 @@ Diese Kette kann man beliebig lange fortführen und die Spieler so durch die Mis
 
 ![](http://i.imgur.com/NIjjbpZ.png)
 
+## "Gebiet Eingenommen" Trigger
+Der "Seized By" Trigger löst aus, sobald BLUFOR das eingeschlossene Gebiet effektiv kontrolliert. Es können also noch Gegner am Leben sein, BLUFOR hat aber die Übermacht. Die Übermacht wird vom Spiel nicht nur nach Anzahl der präsenten Kräfte ausgewertet, sondern auch nach Stärke. BLUFOR kann zum Beispiel das Gebiet mit *einem* Kampfpanzer kontrollieren, wenn noch *fünf* gegnerische Soldaten im Gebiet sind.
+
 ***
 
 Wir wissen jetzt alles, was es über das Template zu wissen gibt. Wenn wir unsere Mission fertig gebaut haben, machen wir uns daran, sie auf den Gruppe-Adler Server zu laden.
