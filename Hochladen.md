@@ -16,4 +16,8 @@ Als Adler können wir unsere Mission direkt hochladen. Dafür gehen wir in den T
 
 Die Mission ist dann auf allen vier Adlerservern verfügbar und kann ausgewählt werden, indem wir uns zunächst als Admin einloggen und dann den `#missions` Befehl benutzen.
 
+***
+Haben wir unsere Mission ausgiebig getestet ist es Zeit, einen Spieltagsthread im Forum zu erstellen.  
+
+[![](http://i.imgur.com/G0ZmvsF.png)](Thread erstellen)
 
