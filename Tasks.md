@@ -7,8 +7,11 @@ Diese Kette kann man beliebig lange fortführen und die Spieler so durch die Mis
 
 ![](http://i.imgur.com/NIjjbpZ.png)
 
-## "Gebiet Eingenommen" Trigger
+## "Gebiet eingenommen" Trigger
 Der "Seized By" Trigger löst aus, sobald BLUFOR das eingeschlossene Gebiet effektiv kontrolliert. Es können also noch Gegner am Leben sein, BLUFOR hat aber die Übermacht. Die Übermacht wird vom Spiel nicht nur nach Anzahl der präsenten Kräfte ausgewertet, sondern auch nach Stärke. BLUFOR kann zum Beispiel das Gebiet mit *einem* Kampfpanzer kontrollieren, wenn noch *fünf* gegnerische Soldaten im Gebiet sind.
+
+## "Gebiet gesäubert" Trigger
+Der "not present" Trigger löst aus, wenn keine OPFOR Einheit mehr im Gebiet am Leben ist. Die Spieler müssen also den gesamten Triggerbereich säubern. Dieser Trigger macht zum Beispiel Sinn, wenn eine Stadt Haus für Haus geklärt werden soll.
 
 ***
 
