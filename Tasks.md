@@ -1,0 +1,14 @@
+Auf der Karte finden wir einige Beispiel-Tasks und -Trigger. Diese dienen nur der Veranschaulichung eines möglichen Aufbaus eines Szenario-Ablaufs und müssen vor Fertigstellung unserer Mission gelöscht werden, um nicht leere Tasks zu erzeugen.
+
+## Verkettete Tasks
+Schauen wir uns zunächst die Beispiel-Taskkette an. Task 1 wird am Beginn der Mission durch das erste *Create Task* Modul erzeugt. Sobald Trigger 1 ausgelöst wird, aktiviert er alle Module, die mit ihm synchronisiert sind. Er aktiviert also erstens das erste *Set Task State* Modul und schließt damit Task 1 als *erfüllt* ab. Zweitens aktiviert er das zweite *Create Task* Modul und erstellt damit Task 2. Task 2 wiederum wird als *erfüllt* abgeschlossen, sobald Trigger 2 ausgelöst wird.
+
+Diese Kette kann man beliebig lange fortführen und die Spieler so durch die Mission leiten. Auch können an einem Trigger mehrere *Create Task* Module hängen, sodass bei Erfüllung eines Tasks mehrere neue erstellt werden.
+
+![](http://i.imgur.com/NIjjbpZ.png)
+
+***
+
+Wir wissen jetzt alles, was es über das Template zu wissen gibt. Wenn wir unsere Mission fertig gebaut haben, machen wir uns daran, sie auf den Gruppe-Adler Server zu laden.
+
+[![](http://i.imgur.com/G0ZmvsF.png)](Hochladen)
