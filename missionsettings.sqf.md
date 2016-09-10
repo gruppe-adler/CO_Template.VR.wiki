@@ -10,6 +10,8 @@ Im Parameter `loadScreen` kann der Pfad zu einem selbsterstellten Ladebild angeg
 `_civTraffic` stellt den zufällig generierten Zivilverkehr ein bzw. aus. Ausserhalb der Sichtweite der Spieler spawnen zivile KI-Fahrzeuge mit einer zufällige Fahrtroute. Nach einer gewissen Zeit despawnen sie wieder ausserhalb der Sichtweite der Spieler.  
 
 ## Respawn
+Mehr zum Thema Respawn kommt später in der Anleitung auf der Seite [[Respawning]].
+
 `respawnDelay` stellt die Respawnzeit ein. Dieser Eintrag ist nur dann wichtig, wenn die *ACE-Medical* Moduleinstellungen im [[3DEN-Editor]] so verändert werden, dass es möglich ist zu sterben. Ein Wert von 99999 ist effektiv Permadeath, erlaubt aber trotzdem noch *Join-In-Progress*.
 
 `_waveRespawn` stellt Wellen-Respawn ein bzw. aus. Wenn Wellen-Respawn ausgeschaltet ist, können die folgenden Einträge vernachlässigt werden. Wenn Wellen-Respawn eingeschaltet ist, ist der Eintrag `respawnDelay` irrelevant.
