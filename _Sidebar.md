@@ -4,6 +4,7 @@ Gruppe Adler Coop Template
 ===============
 
 * [[Home]]
+* [[Features]]
 * [[Updates]]
 * [[Texteditor]]
 * [[Headless vs. Caching]]
