@@ -81,4 +81,4 @@ BILD: KARTE
 
 Und das war es dann auch schon. Wir freuen uns auf Deine Coop-Mission!
 
-[![](http://i.imgur.com/aFDxshK.png)](Home)
+[![](http://i.imgur.com/0Tat8Ve.png)](Home)
