@@ -15,7 +15,7 @@ Das Template erstellt automatisch die hier angegebenen Einträge als Briefing f�
 ## Respawn
 `respawnDelay` stellt die Respawnzeit ein. Dieser Eintrag ist nur dann wichtig, wenn die *ACE-Medical* Moduleinstellungen im [[3DEN-Editor]] so verändert werden, dass es möglich ist zu sterben. Ein Wert von 99999 ist effektiv Permadeath, erlaubt aber trotzdem noch *Join-In-Progress*.
 
-`_waveRespawn` stellt Wellen-Respawn ein bzw. aus. Wenn Wellen-Respawn ausgeschaltet ist, können die folgenden Einträge vernachlässigt werden.
+`_waveRespawn` stellt Wellen-Respawn ein bzw. aus. Wenn Wellen-Respawn ausgeschaltet ist, können die folgenden Einträge vernachlässigt werden. Wenn Wellen-Respawn eingeschaltet ist, ist der Eintrag `respawnDelay` irrelevant.
 
 `_waveRespawnTime` stellt die Respawnzeit für eine Welle ein. Die Zeit läuft los, sobald der erste Spieler der Welle hinzugefügt wurde.
 
