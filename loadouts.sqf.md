@@ -68,3 +68,9 @@ Das bedeutet, um einen Sprengmeister mit US Army OCP Loadout als Spielerslot zur
 
 ## Eigene Loadouts
 Eigene Loadouts können im Ordner *loadouts* festgelegt werden. Die Dokumentation zum Loadoutsystem gibt es unter [github/gruppe-adler/grad-loadout](https://github.com/gruppe-adler/grad-loadout). Neu erstellte Loadouts nehmen wir gerne ins Template auf, dann haben alle etwas davon.
+
+***
+
+Jetzt geht's im Missionseditor im Spiel weiter.
+
+[![](http://i.imgur.com/G0ZmvsF.png)](Module)
