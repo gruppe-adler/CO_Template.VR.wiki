@@ -5,7 +5,7 @@ Die Virtual Arsenal (VA) Kiste erlaubt es den Spielern, das virtuelle Arsenal zu
 
 `0 = ["AmmoboxInit",[this,true]] spawn BIS_fnc_arsenal;`
 
-Diesen Code können wir in das Init-Feld jedes beliebigen Objektes kopieren um machen es damit zu einem VA Zugangspunkt.
+Diesen Code können wir in das Init-Feld jedes beliebigen Objektes kopieren und machen es damit zu einem VA Zugangspunkt.
 
 ![](http://i.imgur.com/0BRUicd.png)
 
