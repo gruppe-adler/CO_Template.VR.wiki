@@ -19,7 +19,7 @@ Gruppe Adler Coop Template
 * [[Einheiten]]
 * [[Respawning]]
 * [[Weitere Objekte]]
-* [[Tasks]]
+* [[Tasks und Trigger]]
 * [[Hochladen]]
 * [[Thread erstellen]]
 
