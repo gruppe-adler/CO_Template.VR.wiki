@@ -25,13 +25,13 @@ Mehr zum Thema Respawn kommt später in der Anleitung auf der Seite [[Respawning
 ## AI Caching
 Im Template ist ein KI-Caching System enthalten, was über diese Parameter ein-/ausgeschaltet und eingestellt werden kann. Die voreingestellten Werte werden nicht in jeder Mission sinnvoll sein und sollten angepasst werden.  
 
-Caching macht nur Sinn, wenn ohne Headless Client gespielt wird, da Einheiten auf dem HC nicht gecached werden können.Mehr Informationen dazu auf der Seite [[Headless vs. Caching]]
+Caching macht nur Sinn, wenn ohne Headless Client gespielt wird, da Einheiten auf dem HC nicht gecached werden können. Mehr Informationen dazu auf der Seite [[Headless vs. Caching]]
 
 `_useCaching` stellt das Caching System ein/aus. Wenn ausgeschaltet, können alle folgenden Einstellungen übersprungen werden.
 
 `_cachingDebug` schaltet den Debug-Modus ein/aus. Im Debug-Modus werden die Aktivitäten des Systems in den Serverlog geschrieben.
 
-`_cachingRange` bestimmt die Mindestentfernung, die KI-Einheiten zu allen Spielern haben müssen, damit sie gecached werden können.  
+`_cachingRange` bestimmt die Mindestentfernung, die KI-Einheiten zu allen Spielern haben müssen, damit sie gecached werden können. Dieser Wert sollte zu jeder Zeit größer sein als die effektive Sichtweite der Spieler, da gecachte Einheiten nicht sichtbar sind.
 
 `_cachingAgressiveness` bestimmt welche KI-Einheiten gecached werden können.  
 1 - nur nicht-Gruppenführer und nicht-Fahrer (dies ist die richtige Einstellung für Zeus-Missionen, da auch gecachte Gruppen kontrollierbar bleiben!)  
