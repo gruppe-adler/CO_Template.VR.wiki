@@ -33,7 +33,7 @@ Caching macht nur Sinn, wenn ohne Headless Client gespielt wird, da Einheiten au
 
 `_cachingRange` bestimmt die Mindestentfernung, die KI-Einheiten zu allen Spielern haben müssen, damit sie gecached werden können. Dieser Wert sollte zu jeder Zeit größer sein als die effektive Sichtweite der Spieler, da gecachte Einheiten nicht sichtbar sind.
 
-`_cachingAgressiveness` bestimmt welche KI-Einheiten gecached werden können.  
+`_cachingAggressiveness` bestimmt welche KI-Einheiten gecached werden können.  
 1 - nur nicht-Gruppenführer und nicht-Fahrer (dies ist die richtige Einstellung für Zeus-Missionen, da auch gecachte Gruppen kontrollierbar bleiben!)  
 2 - alle statischen Einheiten exklusive Fahrer (dies ist die richtige Einstellung für fast alle anderen Missionen)  
 3 - alle Einheiten inklusive Fahrer und Gruppenführer
