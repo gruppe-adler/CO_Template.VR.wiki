@@ -1,3 +1,5 @@
+![](https://cloud.githubusercontent.com/assets/500164/18406187/0f95a7f0-76fa-11e6-9027-52756f12647e.png)
+
 ## Gruppe Adler Coop Template
 
 Ziel dieser Vorlage ist es, eine standardisierte Plattform für unsere Coop Missionen zu bieten und dem Missionsersteller den Großteil der Voreinstellungsarbeit abzunehmen.
