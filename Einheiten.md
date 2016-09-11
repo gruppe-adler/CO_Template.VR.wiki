@@ -29,7 +29,7 @@ Wenn wir zusätzliche Spielereinheiten platzieren wollen, müssen wir darauf ach
 * Opfor:          CSAT >> Men
 * Independent:    AAF >> Men
 
-Von den angegebenen Kategorien haben die folgenden Einheiten ein Standardloadout:
+Von den angegebenen Kategorien haben nur die folgenden Einheiten ein Standardloadout:
 
 | Englisch:                                  | Deutsch:                                           | Funktion:                               |
 |--------------------------------------------|----------------------------------------------------|-----------------------------------------|
