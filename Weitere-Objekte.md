@@ -13,4 +13,4 @@ Diesen Code können wir in das Init-Feld jedes beliebigen Objektes kopieren um m
 
 Schauen wir uns jetzt die Tasks und Trigger an.
 
-[![](http://i.imgur.com/G0ZmvsF.png)](Tasks)
+[![](http://i.imgur.com/G0ZmvsF.png)](Tasks und Trigger)
