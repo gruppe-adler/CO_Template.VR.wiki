@@ -1,9 +1,7 @@
-Für den zweiten Abschnitt dieser Anleitung wird ein beliebiger Texteditor benötigt. Mehr dazu auf der [[Texteditor]] Seite.
-
 ## Explorer
 1. [[Installation]]
 
-## Texteditor
+## [[Texteditor]]
 1. [[missionsettings.sqf]]
 2. [[briefing.sqf]]
 3. [[loadouts.sqf]]
