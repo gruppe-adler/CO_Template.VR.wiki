@@ -17,7 +17,3 @@
 ## Veröffentlichen
 1. [[Hochladen]]
 2. [[Thread erstellen]]
-
-***
-
-[![](http://i.imgur.com/G0ZmvsF.png)](Installation)
