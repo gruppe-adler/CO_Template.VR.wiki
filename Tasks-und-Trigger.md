@@ -19,7 +19,7 @@ Der "not present" Trigger löst aus, wenn keine OPFOR Einheit mehr im Gebiet am 
 ## "Objekte zerstört" Trigger
 Dieser Trigger löst aus, sobald alle mit ihm synchronisierten Objekte zerstört sind. Weitere Objekte können mit `Rechtsklick --> Connect --> Sync to` mit dem Trigger synchronisiert werden. Dieser Trigger läuft nicht über die Einstellung im *Activation* Feld, sondern über den Code im *Condition* Feld:
 
-`[] call {{if (alive _x) exitWith {false}; !alive _x} forEach (synchronizedObjects thisTrigger)}`
+`{alive _x} count (synchronizedObjects thisTrigger) == 0`
 
 ***
 
