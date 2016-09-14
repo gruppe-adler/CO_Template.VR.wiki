@@ -19,8 +19,8 @@ Funktioniert wie der "Gebiet eingenommen" Trigger, hat aber eine *Timeout* Einst
 ### "Gebiet gesäubert"
 Der "not present" Trigger löst aus, wenn keine OPFOR Einheit mehr im Gebiet am Leben ist. Die Spieler müssen also den gesamten Triggerbereich säubern. Dieser Trigger macht zum Beispiel Sinn, wenn eine Stadt Haus für Haus geklärt werden soll.
 
-### "Objekte zerstört"
-Dieser Trigger löst aus, sobald alle mit ihm synchronisierten Objekte zerstört sind. Dieser Trigger läuft nicht über die Einstellung im *Activation* Feld, sondern über den Code im *Condition* Feld:
+### "Objekte zerstört/eingesammelt"
+Dieser Trigger löst aus, sobald alle mit ihm synchronisierten Objekte zerstört sind. Objekte, die eingesammelt wurden gelten ebenfalls als "zerstört", sodass dieser Trigger beispielsweise auch für Intelobjekte benutzt werden kann. Der Trigger läuft nicht über die Einstellung im *Activation* Feld, sondern über den Code im *Condition* Feld:
 
 `{alive _x} count (synchronizedObjects thisTrigger) == 0`
 
