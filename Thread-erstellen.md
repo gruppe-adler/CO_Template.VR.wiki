@@ -34,7 +34,7 @@ SONSTIGES
 
 ***
 
-### Slots (0/22)
+### Slots (0/24)
 **Zugtrupp:**
 00 - Zugführer - 
 01 - Ass. Zugführer - 
@@ -43,30 +43,32 @@ SONSTIGES
 **Alpha:**
 03 - Gruppenführer - 
 04 - Ass. Gruppenführer -
+05 - Gruppensanitäter - 
 
-05 - Truppführer -
-06 - LMG Schütze - 
-07 - Schütze (AT)
-08 - Truppsanitäter - 
+06 - Truppführer -
+07 - LMG Schütze - 
+08 - Schütze (AT)
+09 - Ass. LMG Schütze - 
 
-09 - Truppführer - 
-10 - LMG Schütze - 
-11 - Schütze (AT) - 
-12 - Grenadier - 
+10 - Truppführer - 
+11 - LMG Schütze - 
+12 - Schütze (AT) - 
+13 - Grenadier - 
 
 **Bravo:**
-13 - Gruppenführer - 
-14 - Ass. Gruppenführer -
+14 - Gruppenführer - 
+15 - Ass. Gruppenführer -
+16 - Gruppensanitäter -
 
-15 - Truppführer -
-16 - LMG Schütze - 
-17 - Schütze (AT)
-18 - Truppsanitäter - 
+17 - Truppführer -
+18 - LMG Schütze - 
+19 - Schütze (AT)
+20 - Ass. LMG Schütze - 
 
-19 - Truppführer - 
-20 - LMG Schütze - 
-21 - Schütze (AT) - 
-22 - Grenadier - 
+21 - Truppführer - 
+22 - LMG Schütze - 
+23 - Schütze (AT) - 
+24 - Grenadier - 
 
 **Ungeslottet:**
 (-)
