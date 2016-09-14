@@ -9,6 +9,11 @@ Diesen Code können wir in das Init-Feld jedes beliebigen Objektes kopieren und 
 
 ![](http://i.imgur.com/0BRUicd.png)
 
+## Eingeschränktes Virtual Arsenal
+Ein Virtual Arsenal Zugangspunkt mit Whitelist, in der alle Gegenstände aufgezählt werden müssen, die in diesem Arsenal verfügbar sein sollen. Die Funktion der Whitelist wird auf der Seite [[limitedArsenalItems.sqf]] erklärt. Den Code aus dem Init-Feld können wir erneut in jedes beliebige Objekt kopieren:
+
+`0 = [this] execVM "helpers\limitedArsenal.sqf"`
+
 ***
 
 Schauen wir uns jetzt die Tasks und Trigger an.
