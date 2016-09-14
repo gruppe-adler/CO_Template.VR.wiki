@@ -21,7 +21,7 @@ Aus dem Arsenal holen wir uns jetzt alles, was den Spielern später im eingeschr
 ![](http://i.imgur.com/lxfuNtR.png)
 
 ***
-Daraufhin wird uns ein Array ausgegeben, aus dem wir alle Items, sortiert nach Kategorie, entnehmen können. Wichtig sind aus den Zeilen 5,6,7,8 die Klassennamen in den ersten, inneren eckigen Klammern. Für die Items nehmen wir also beispielsweise `"ItemCompass", "ItemGPS"` und fügen sie hier ein: `_items = [HIER EINFÜGEN];`.
+Daraufhin wird uns ein Array ausgegeben, aus dem wir alle Items, sortiert nach Kategorie, entnehmen können. Wichtig sind aus den Zeilen 5,6,7,8 die Klassennamen in den ersten, inneren eckigen Klammern. Für die Items nehmen wir also beispielsweise `"ItemCompass", "ItemGPS"` und fügen sie hier in unserer Datei ein: `_items = [HIER EINFÜGEN];`.
 
 ```
 [["%ALL"],
