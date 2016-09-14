@@ -13,6 +13,7 @@ Gruppe Adler Coop Template
 * [[Installation]]
 * [[missionsettings.sqf]]
 * [[briefing.sqf]]
+* [[limitedArsenalItems.sqf]]
 * [[loadouts.sqf]]
 * [[3DEN-Editor]]
 * [[Module]]
