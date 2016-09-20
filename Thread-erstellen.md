@@ -15,6 +15,7 @@ COOP - PARTEI1 vs. PARTEI2
 Map: MAP
 Medical System: BASIC/ADVANCED
 Permadeath: EIN/AUS
+Loadouts: FEST/VIRTUAL ARSENAL/...
 
 ***
 
