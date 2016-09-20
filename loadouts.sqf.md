@@ -13,7 +13,7 @@ Beispiel: `_loadoutFaction = "USOCP";`.
 | "USMPT"     | US Marines MARPAT      | NATO                 |
 | "RUFlora"   | RUS MSV Flora          | CSAT                 |
 | "RUEMR"     | RUS MSV EMR-Summer     | CSAT                 |
-| "ModerateRebels | halbzivile Rebellen | AAF |
+| "ModerateRebels" | halbzivile Rebellen | AAF |
 
 Um keine Loadouts zu vergeben, muss der Text zwischen den Anführungszeichen gelöscht werden.  
 Beispiel: `_loadoutFaction = "";`.  
