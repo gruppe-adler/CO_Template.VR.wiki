@@ -36,6 +36,6 @@ Daraufhin wird uns ein Array ausgegeben, aus dem wir alle Items, sortiert nach K
 
 ***
 
-Weiter geht's mit der Auswahl der Loadouts.
+Weiter geht's mit den Einstellungen für die persönliche Ausrüstung.
 
-[![](http://i.imgur.com/G0ZmvsF.png)](loadouts.sqf)
+[![](http://i.imgur.com/G0ZmvsF.png)](customGear.hpp)
