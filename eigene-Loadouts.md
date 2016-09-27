@@ -68,3 +68,41 @@ Direkt darunter finden wir die Klasse *AllPlayable*. In dieser Klasse ist festge
 | watch                    | Armbanduhr              | 
 | gps                      | GPS                     | 
 | radio                    | Funkgerät               | 
+
+Beispiel:
+```
+  class AllPlayable {
+    uniform = "ARC_GER_Flecktarn_Uniform";
+    vest = "ARC_GER_Flecktarn_Plate_Carrier";
+    ...
+```
+
+## Type
+In der Klasse *Type* werden jetzt die Feinheiten für die einzelnen Soldatenklassen definiert. Jeder hier gelistete Einheitentyp hat bereits *alle* Gegenstände, die wir ihm in der *AllPlayable* Klasse gegeben haben. Weiterhin erben alle Einheiten vom normalen Rifleman *B_Soldier_F*. Das bedeutet alles, was wir dem Rifleman geben, erhalten auch alle anderen Einheiten sofern wir die Einträge nicht überschreiben.
+
+Beispiel: Der Autorifleman überschreibt die Primärwaffe, die er aus der Klasse *AllPlayable* erbt, mit dem MG *arifle_SPAR_02_blk_F*. Außerdem überschreibt er den Rucksack, den er vom Rifleman erbt mit dem *ARC_GER_Backpack_Flecktarn*. Er hat aber weiterhin die gleiche Uniform, Weste, etc. wie alle anderen spielbaren Einheiten.
+ 
+```
+//Rifleman
+class B_Soldier_F {
+  backpack = "ARC_GER_Kitbag_compact_Flecktarn";
+};
+
+//Autorifleman
+class B_soldier_AR_F: B_Soldier_F {
+  primaryWeapon = "arifle_SPAR_02_blk_F";
+  backpack = "ARC_GER_Backpack_Flecktarn";
+};
+```
+
+### Gegenstände hinzufügen
+In den Einträgen `addItemsToUniform`, `addItemsToVest` und `addItemsToBackpack` werden die Gegenstände definiert, die in das Inventar des jeweiligen Kleidungsstückes gesteckt werden. Über das Makro *LIST_N* können mehrere Gegenstände des gleichen Typs hinzugefügt werden. Achtung: Das Makro geht nur von 2 bis 20. Die Einträge werden durch Kommata getrennt. Hinter dem letzten Eintrag steht kein Komma.
+
+Beispiel: Wir fügen dem Backpack eine Rauchgranate und 30 Bandagen hinzu.
+```
+addItemsToBackpack[] = {
+  "SmokeShell",
+  LIST_20("ACE_fieldDressing"),
+  LIST_10("ACE_fieldDressing")
+};
+```
