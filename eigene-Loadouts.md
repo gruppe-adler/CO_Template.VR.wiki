@@ -95,7 +95,7 @@ class B_soldier_AR_F: B_Soldier_F {
 };
 ```
 
-### Gegenstände hinzufügen
+## Gegenstände hinzufügen
 In den Einträgen `addItemsToUniform`, `addItemsToVest` und `addItemsToBackpack` werden die Gegenstände definiert, die in das Inventar des jeweiligen Kleidungsstückes gesteckt werden. Über das Makro *LIST_N* können mehrere Gegenstände des gleichen Typs hinzugefügt werden. Achtung: Das Makro geht nur von 2 bis 20. Die Einträge werden durch Kommata getrennt. Hinter dem letzten Eintrag steht kein Komma.
 
 Beispiel: Wir fügen dem Backpack eine Rauchgranate und 30 Bandagen hinzu.
