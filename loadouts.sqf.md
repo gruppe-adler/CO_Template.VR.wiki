@@ -37,7 +37,7 @@ zu
 ```
 
 ## Eigene Loadouts
-Eigene Loadouts können im Ordner *loadouts* festgelegt werden. Die Dokumentation zum Loadoutsystem gibt es unter [github/gruppe-adler/grad-loadout](https://github.com/gruppe-adler/grad-loadout). Neu erstellte Loadouts nehmen wir gerne ins Template auf, dann haben alle etwas davon.
+Eigene Loadouts können im Ordner *loadouts* festgelegt werden - es ist allerdings etwas Vorwissen erforderlich. Mehr dazu auf der Seite [[eigene Loadouts]]. Neu erstellte Loadouts nehmen wir gerne ins Template auf, dann haben alle etwas davon.
 
 ***
 
