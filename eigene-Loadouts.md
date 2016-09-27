@@ -6,7 +6,7 @@ Das verwendete Modul - **Gr**uppe **Ad**ler Loadout - ist ein klassenbasiertes L
 Die vollständige Dokumentation mit allen Details zum Loadoutsystem gibt es unter [github/gruppe-adler/grad-loadout](https://github.com/gruppe-adler/grad-loadout) auf Englisch. Wir beschäftigen uns auf dieser Seite aber zunächst nur mit unserem speziellen Anwendungsfall, nämlich Loadouts für unsere Mission zu erstellen.
 
 ## Vorarbeit
-Im Order *loadouts* finden wir eine Datei namens *TEMPLATE.hpp*. Diese Datei kopieren wir und nennen die Kopie um (z.B. *Police.hpp*). Weiterhin im Ordner *loadouts* öffnen wir jetzt die Datei *loadouts.hpp* und tragen in der Klasse *Loadouts* den gerade vergebenen Dateinamen ein (z.B. `#include "Police.hpp"`). Damit sind wir mit der Vorarbeit fertig und können die Datei speichern und schließen.
+Im Order *loadouts* finden wir mehrere Dateien *TEMPLATE_XXX.hpp*. Um Blufor Loadouts zu erstellen, brauchen wir die Datei *TEMPLATE_BLU.hpp* - die anderen zwei Dateien sind für die anderen zwei Seiten zuständig. Diese Datei kopieren wir und nennen die Kopie um (z.B. *Police.hpp*). Weiterhin im Ordner *loadouts* öffnen wir jetzt die Datei *loadouts.hpp* und tragen in der Klasse *Loadouts* den gerade vergebenen Dateinamen ein (z.B. `#include "Police.hpp"`). Damit sind wir mit der Vorarbeit fertig und können die Datei speichern und schließen.
 
 ```
 class Loadouts {
