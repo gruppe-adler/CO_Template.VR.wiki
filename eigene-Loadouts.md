@@ -95,6 +95,9 @@ class B_soldier_AR_F: B_Soldier_F {
 };
 ```
 
+## Rank
+In der Klasse *Rank* wird Sonderloadout abhängig vom Rang der Einheit festgelegt. In den im Template enthaltenen Loadouts erhält hier der Rang der Zugführer, *Lieutenant*, eine Fieldcap statt dem normalen Helm, um ihn besser erkennen zu können. Wenn wir in unserem Loadout keine Extrawurst vergeben wollen, dann können wir diese Klasse einfach ignorieren.
+
 ## Gegenstände hinzufügen
 In den Einträgen `addItemsToUniform`, `addItemsToVest` und `addItemsToBackpack` werden die Gegenstände definiert, die in das Inventar des jeweiligen Kleidungsstückes gesteckt werden. Über das Makro *LIST_N* können mehrere Gegenstände des gleichen Typs hinzugefügt werden. Achtung: Das Makro geht nur von 2 bis 20. Die Einträge werden durch Kommata getrennt. Hinter dem letzten Eintrag steht kein Komma.
 
