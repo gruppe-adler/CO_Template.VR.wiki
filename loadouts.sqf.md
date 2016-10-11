@@ -41,6 +41,6 @@ Eigene Loadouts können im Ordner *loadouts* festgelegt werden - es ist allerdin
 
 ***
 
-Jetzt schauen wir uns unser eigenes Init-Skript an.
+Jetzt geht's im Missionseditor im Spiel weiter.
 
-[![](http://i.imgur.com/G0ZmvsF.png)](userInit.sqf)
+[![](http://i.imgur.com/G0ZmvsF.png)](3DEN-Editor)
