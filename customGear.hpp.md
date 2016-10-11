@@ -25,6 +25,6 @@ Beispiel3: Alles ist erlaubt. Im Missionsloadout ist einem Spieler kein Visier z
 
 ***
 
-Weiter geht's mit den Gruppennamen.
+Weiter geht's mit der Auswahl der Loadouts.
 
-[![](http://i.imgur.com/G0ZmvsF.png)](groupNames.sqf)
+[![](http://i.imgur.com/G0ZmvsF.png)](loadouts.sqf)
