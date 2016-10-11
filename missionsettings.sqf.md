@@ -22,18 +22,6 @@ Mehr zum Thema Respawn kommt später in der Anleitung auf der Seite [[Respawning
 
 `_bluforWaveSize`, `_opforWaveSize`, `_indepWaveSize` stellen die Wellengröße für die jeweilige Seite ein. Ein Wert von 0 bedeutet, dass die Wellengröße abhängig von der Spieleranzahl automatisch festgelegt wird. Ein Wert von -1 bedeutet, dass der Wellen-Respawn für diese Seite deaktiviert ist.
 
-`_bluMaxWaves`, `_opfMaxWaves`, `_indepMaxWaves` stellen die maximale Anzahl an Wellen für die jeweilige Seite ein, die respawnen können.
-
-`_waitSpectator` stellt ein, ob während der Wellen-Respawn-Wartezeit eine Spectator-Kamera zur Verfügung steht. Wenn dieser Wert auf *false* steht, können die folgenden Einträge vernachlässigt werden.
-
-`_waitSpecSides` stellt die Seiten ein, die im Spectator-Interface zur Verfügung stehen.
-
-`_waitSpecAI` stellt ein, ob KI-Einheiten im Spectator-Interface zur Verfügung stehen.
-
-`_waitSpecFreecam` stellt ein, ob die freie Kamera im Spectator Modus benutzt werden kann.
-
-`_waitSpec3PP` stellt ein, ob die Schulterkamera im Spectator Modus benutzt werden kann.
-
 ## AI Caching
 Im Template ist ein KI-Caching System enthalten, was über diese Parameter ein-/ausgeschaltet und eingestellt werden kann. Die voreingestellten Werte werden nicht in jeder Mission sinnvoll sein und sollten angepasst werden.  
 
