@@ -16,7 +16,8 @@ Gruppe Adler Coop Template
 * [[briefing.sqf]]
 * [[limitedArsenalItems.sqf]]
 * [[customGear.hpp]]
-* [[groupNames.sqf]]
+* [[radioSettings.sqf]]
+* [[groupSettings.sqf]]
 * [[loadouts.sqf]]
 * [[userInit.sqf]]
 * [[3DEN-Editor]]
@@ -29,8 +30,6 @@ Gruppe Adler Coop Template
 * [[Thread erstellen]]
 
 ### [[Funktionen]]
-
-
 * [[fn_initClient]]
 * [[fn_setClientAction]]
 * [[fn_getFactionClasses]]
