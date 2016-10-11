@@ -16,6 +16,7 @@ Gruppe Adler Coop Template
 * [[briefing.sqf]]
 * [[limitedArsenalItems.sqf]]
 * [[customGear.hpp]]
+* [[groupNames.sqf]]
 * [[loadouts.sqf]]
 * [[3DEN-Editor]]
 * [[Module]]
