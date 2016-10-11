@@ -1,0 +1,32 @@
+In *USERSCRIPTS\radioSettings.sqf* werden Funkfrequenzen und Kanalnamen festgelegt.
+
+## Frequenzen
+Im ersten Array werden die Shortrange Frequenzen, im zweiten die Longrange Frequenzen festgelegt. Frequenzen werden als Zahlen mit maximal einer Nachkommastelle gelistet. Als Dezimaltrennzeichen wird der Punkt `.` verwendet.
+
+Shortrange Frequenzen können zwischen 30 und 512 liegen.
+
+Longrange Frequenzen können zwischen 30 und 87 liegen.
+
+## Kanalnamen
+Den eingestellten Frequenzen können Kanalnamen gegeben werden. Wird ein Kanalname vergeben, wird dieser bei Spielstart oben rechts neben der Karte als Marker erstellt. Um einen Kanalnamen zu vergeben, wird statt der Frequenz (Beispiel: `50`) ein Array mit Frequenz und Kanalnamen eingetragen (Beispiel: `[50, "Offtopic-Kanal"]`).
+
+Beispiel:
+
+```
+[
+  [50, "Gruppenkanal Alpha"],
+  [60, "Truppkanal Alpha 1"],
+  [70, "Truppkanal Alpha 2"],
+  [80, "Gruppenkanal Bravo"],
+  [90, "Truppkanal Bravo 1"],
+  [100, "Truppkanal Bravo 2"],
+  110,
+  120
+]
+```
+
+***
+
+Weiter geht's mit den Gruppennamen.
+
+[![](http://i.imgur.com/G0ZmvsF.png)](groupSettings.sqf)
