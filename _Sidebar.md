@@ -18,7 +18,6 @@ Gruppe Adler Coop Template
 * [[customGear.hpp]]
 * [[groupNames.sqf]]
 * [[loadouts.sqf]]
-* [[userInit.sqf]]
 * [[3DEN-Editor]]
 * [[Module]]
 * [[Einheiten]]
