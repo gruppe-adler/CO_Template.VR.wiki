@@ -10,7 +10,8 @@ Syntax:
 Beispiel:
 
 ```
-//Gruppe 1 bekommt den Namen "Command", den Kanal 7 auf der Shortrange und den Kanal 1 auf der Longrange voreingestellt.
+//Gruppe 1 bekommt den Namen "Command", den Kanal 7 auf der Shortrange 
+//und den Kanal 1 auf der Longrange voreingestellt.
 [
   ["Command",7,1],
   ["Alpha",1,1],
@@ -21,6 +22,8 @@ Beispiel:
   ["Bravo 2",6,1]
 ]
 ```
+
+![](http://imgur.com/a/uaMPo)
 
 ***
 
