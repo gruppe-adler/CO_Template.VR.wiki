@@ -23,7 +23,7 @@ Beispiel:
 ]
 ```
 
-![](http://imgur.com/a/uaMPo)
+![](http://i.imgur.com/eFis4G5.png)
 
 ***
 
