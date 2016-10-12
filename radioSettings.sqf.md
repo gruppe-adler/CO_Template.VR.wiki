@@ -25,6 +25,9 @@ Beispiel:
 ]
 ```
 
+Im Spiel sieht das ganze dann so aus:
+![](http://i.imgur.com/eFis4G5.png)
+
 ***
 
 Weiter geht's mit den Gruppennamen.
