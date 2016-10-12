@@ -23,8 +23,6 @@ Beispiel:
 ]
 ```
 
-![](http://i.imgur.com/eFis4G5.png)
-
 ***
 
 Weiter geht's mit der Auswahl der Loadouts.
