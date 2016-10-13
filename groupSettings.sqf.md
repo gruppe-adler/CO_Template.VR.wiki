@@ -1,7 +1,7 @@
 In *USERSCRIPTS\groupSettings.sqf* werden Einstellungen für alle spielbaren Gruppen festgelegt.
 
 ## Gruppeneinstellungen
-Wir finden in dieser Datei zunächst ein leeres Array. In dieses Array können wir die Gruppeneinstellungen für unsere Spieler eintragen. Eingestellt werden Gruppenname, voreingestellter Shortrange Kanal und voreingestellter Longrange Kanal. Ist das Array leer, so werden keine Gruppennamen und Kanäle vergeben.Die hier verwendete Reihenfolge muss der Reihenfolge der Slotliste entsprechen. Benutzt eine Gruppe keine Longrange, so muss der Kanal trotzdem definiert sein. Achtung: Wie immer bei Arrays, kommt hinter dem letzten Eintrag kein Komma.
+Wir finden in dieser Datei zunächst ein leeres Array. In dieses Array können wir die Gruppeneinstellungen für unsere Spieler eintragen. Eingestellt werden Gruppenname, voreingestellter Shortrange Kanal und voreingestellter Longrange Kanal. Ist das Array leer, so werden keine Gruppennamen und Kanäle vergeben. Die hier verwendete Reihenfolge muss der Reihenfolge der Slotliste entsprechen. Benutzt eine Gruppe keine Longrange, so muss der Kanal trotzdem definiert sein. Achtung: Wie immer bei Arrays, kommt hinter dem letzten Eintrag kein Komma.
 
 Syntax:
 
