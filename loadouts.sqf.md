@@ -1,28 +1,28 @@
 In *USERSCRIPTS\loadouts.sqf* wird das Standardloadout für die Spieler eingestellt.
 
 ## Parteien
-Im Eintrag `_loadoutFaction` am Anfang der Datei kann eine der folgenden Parteien ausgewählt werden:  
-Beispiel: `_loadoutFaction = "USOCP";`.
+Im den Einträgen `_loadoutFactionBlu`, `_loadoutFactionOpf` und `_loadoutFactionInd` am Anfang der Datei werden die Loadouts für alle Spielereinheiten von Blufor, Opfor und Independent festgelegt. Es können die folgenden Parteien ausgewählt werden:  
+Beispiel: `_loadoutFactionBlu = "USOCP";`.
 
-| Kürzel      |  Camo                  |  Einheiten-Kategorie |
-|-------------|------------------------|----------------------|
-| "BWFleck"   | Bundeswehr Flecktarn   | NATO                 |
-| "BWTrop"    | Bundeswehr Tropentarn  | NATO                 |
-| "USOCP"     | US Army OCP            | NATO                 |
-| "USUCP"     | US Army UCP            | NATO                 |
-| "USMPT"     | US Marines MARPAT      | NATO                 |
-| "RUFlora"   | RUS MSV Flora          | CSAT                 |
-| "RUEMR"     | RUS MSV EMR-Summer     | CSAT                 |
-| "ModerateRebels" | halbzivile Rebellen | AAF |
+| Kürzel      |  Camo                  |
+|-------------|------------------------|
+| "BWFleck"   | Bundeswehr Flecktarn   |
+| "BWTrop"    | Bundeswehr Tropentarn  |
+| "USOCP"     | US Army OCP            |
+| "USUCP"     | US Army UCP            |
+| "USMPT"     | US Marines MARPAT      |
+| "RUFlora"   | RUS MSV Flora          |
+| "RUEMR"     | RUS MSV EMR-Summer     |
+| "ModerateRebels" | halbzivile Rebellen |
 
-Um keine Loadouts zu vergeben, muss der Text zwischen den Anführungszeichen gelöscht werden.  
-Beispiel: `_loadoutFaction = "";`.  
+Wenn ein Eintrag leer bleibt, werden für diese Seite keine Loadouts vergeben.  
+Beispiel: `_loadoutFactionOpf = ""`
 
 ## Zusatzoptionen
 Die darauf folgenden Einträge legen für die oben ausgewählte Partei zusätzliche Loadoutoptionen fest. Sie sind standardmäßig auskommentiert und damit ausgeschaltet. Um eine Option zu benutzen, müssen wir also die beiden Rückstriche entfernen. Beispiel: Ich möchte in meiner Mission Nightvision und Schalldämpfer benutzen. Ich ändere also
 
 ```
-//#define NIGHTVISION 
+//#define NIGHTVISION
 //#define GUNLIGHTS
 //#define LASERS
 //#define SUPPRESSORS
@@ -30,14 +30,14 @@ Die darauf folgenden Einträge legen für die oben ausgewählte Partei zusätzli
 zu
 
 ```
-#define NIGHTVISION 
+#define NIGHTVISION
 //#define GUNLIGHTS
 //#define LASERS
 #define SUPPRESSORS
 ```
 
 ## Eigene Loadouts
-Eigene Loadouts können im Ordner *loadouts* festgelegt werden - es ist allerdings etwas Vorwissen erforderlich. Mehr dazu auf der Seite [[eigene Loadouts]]. Neu erstellte Loadouts nehmen wir gerne ins Template auf, dann haben alle etwas davon.
+Eigene Loadouts können im Ordner *node_modules\grad-factions\factions* festgelegt werden - es ist allerdings etwas Vorwissen erforderlich. Mehr dazu auf der Seite [[eigene Loadouts]]. Neu erstellte Loadouts nehmen wir gerne ins Template auf, dann haben alle etwas davon.
 
 ***
 
