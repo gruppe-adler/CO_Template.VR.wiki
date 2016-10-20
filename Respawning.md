@@ -1,4 +1,4 @@
-Standardmäßig können die Spieler in unseren Coop-Missionen nicht sterben, sondern nur öhnmächtig werden. Trotzdem müssen wir zumindest die Respawnpositionen festlegen, da *Join-In-Progress* Spieler an diesen starten werden.
+Standardmäßig können die Spieler in unseren Coop-Missionen nicht sterben, sondern nur ohnmächtig werden. Trotzdem müssen wir zumindest die Respawnpositionen festlegen, da *Join-In-Progress* Spieler an diesen starten werden.
 
 ## Respawnpositionen
 Weiter rechts auf der Karte finden wir vier Marker, die die Respawnpositionen für die vier Seiten festlegen. Wenn unsere Spieler nur eine Seite spielen werden, können wir die drei übrigen Marker löschen. Sie schaden allerdings auch nicht.
