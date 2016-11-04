@@ -25,6 +25,7 @@ Das Suffix *VR* sagt dem Spiel, auf welcher Karte die Mission spielt. *VR* steht
 | Stratis           | Stratis            |
 | Sugar Lake        | SugarLake          |
 | Takistan          | Takistan           |
+| Tanoa             | Tanoa              |
 | Utes              | utes               |
 | Virtual Reality   | VR                 |
 | VT5 Suomi Finland | vt5                |

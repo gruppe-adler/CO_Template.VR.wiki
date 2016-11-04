@@ -14,16 +14,20 @@ Beispiel:
 
 ```
 [
-  [50, "Gruppenkanal Alpha"],
-  [60, "Truppkanal Alpha 1"],
-  [70, "Truppkanal Alpha 2"],
-  [80, "Gruppenkanal Bravo"],
+  [50, "Gruppenkanal Alpha"],    //Funkkanal 1
+  [60, "Truppkanal Alpha 1"],    //Funkkanal 2
+  [70, "Truppkanal Alpha 2"],    //Funkkanal 3
+  [80, "Gruppenkanal Bravo"],    //...
   [90, "Truppkanal Bravo 1"],
   [100, "Truppkanal Bravo 2"],
   110,
   120
 ]
 ```
+
+Im Spiel sieht das ganze dann so aus:
+
+![](http://i.imgur.com/eFis4G5.png)
 
 ***
 
