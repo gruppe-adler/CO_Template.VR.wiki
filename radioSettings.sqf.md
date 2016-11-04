@@ -10,6 +10,9 @@ Longrange Frequenzen können zwischen 30 und 87 liegen.
 ## Kanalnamen
 Den eingestellten Frequenzen können Kanalnamen gegeben werden. Wird ein Kanalname vergeben, wird dieser bei Spielstart oben rechts neben der Karte als Marker erstellt. Um einen Kanalnamen zu vergeben, wird statt der Frequenz (Beispiel: `50`) ein Array mit Frequenz und Kanalnamen eingetragen (Beispiel: `[50, "Offtopic-Kanal"]`).
 
+## Weitere Kanäle
+Es werden nur die ersten 8 Shortrange und die ersten 9 Longrange Frequenzen voreingestellt. Es können aber trotzdem mehr als 8 bzw. 9 Frequenzen festgelegt werden. Das ist dann nützlich, wenn man einige zusätzliche Funkkanäle am Kartenrand stehen haben will.
+
 Beispiel:
 
 ```
