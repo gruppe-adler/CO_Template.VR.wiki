@@ -1,4 +1,4 @@
-Zunächst müssen wir uns die neueste Version als .zip Archiv von [Github](https://github.com/gruppe-adler/CO_Template.Stratis/releases) herunterladen. Im Archiv finden wir den Ordner *CO_Template.VR*. Diesen extrahieren wir komplett nach:
+Zunächst müssen wir uns die neueste Version von [Github](https://github.com/gruppe-adler/CO_Template.Stratis/releases) herunterladen (CO_Template_*x.x.x*.VR.zip). Im Archiv finden wir den Ordner *CO_Template.VR*. Diesen extrahieren wir komplett nach:
 
 `Dokumente\Arma 3 - Other Profiles\YOURPROFILENAME\mpmissions`
 
