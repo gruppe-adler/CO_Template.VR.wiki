@@ -1,7 +1,7 @@
 Wir sind jetzt also bereit den Spieltagsthread zu eröffnen. Wie genau der Thread aussehen soll können wir natürlich selbst entscheiden. Hier ist eine fertig formatierte Vorlage, an der wir uns orientieren können. Alle zu ersetzenden Einträge sind in Großbuchstaben:
 
 ## Protip
-Um die Mission von den externen Veranstaltungen abzugrenzen, können wir den Adler als Vorschaubild benutzen. Dafür klicken wir, wenn wir den Thread erstellen, auf das ![](http://i.imgur.com/XoRCw6D.png) Symbol. Im Feld *Vorschaubild-URL hier einfügen* fügen wir die Adresse zum Adlerbild ein. Die bekommen wir, indem wir ganz oben in der Statusleiste mit Rechtklick auf den
+Um die Mission von den externen Veranstaltungen abzugrenzen, können wir den Adler als Vorschaubild benutzen. Dafür klicken wir, wenn wir den Thread erstellen, auf das ![](http://i.imgur.com/XoRCw6D.png) Symbol. Im Feld *Vorschaubild-URL hier einfügen* fügen wir die Adresse zum Adlerbild ein. Die bekommen wir, indem wir ganz oben in der Statusleiste mit der rechten Maustaste auf den
 
 ![](https://i.imgur.com/gAxnwNp.png) klicken und *Bildadresse kopieren* auswählen.
 
