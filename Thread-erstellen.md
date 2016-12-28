@@ -53,7 +53,7 @@ SONSTIGES
 
 06 - Truppführer -
 07 - LMG Schütze -
-08 - Schütze (AT)
+08 - Schütze (AT) - 
 09 - Ass. LMG Schütze -
 
 10 - Truppführer -
@@ -68,7 +68,7 @@ SONSTIGES
 
 17 - Truppführer -
 18 - LMG Schütze -
-19 - Schütze (AT)
+19 - Schütze (AT) - 
 20 - Ass. LMG Schütze -
 
 21 - Truppführer -
