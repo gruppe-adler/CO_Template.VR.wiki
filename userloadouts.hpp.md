@@ -1,4 +1,4 @@
-In *USERSCRIPTS\userloadouts.hpp* können wir eigene Loadouts definieren, die dann in der [loadouts.sqf] auswählbar sind. Wenn man vorher nie [Klassen](https://community.bistudio.com/wiki/Class_Inheritance) benutzt hat, ist das nicht ganz einfach. Brauchen wir keine eigenen Loadouts, so können wir diese Seite komplett überspringen.
+In *USERSCRIPTS\userloadouts.hpp* können wir eigene Loadouts definieren, die dann in der [[loadouts.sqf]] auswählbar sind. Wenn man vorher nie [Klassen](https://community.bistudio.com/wiki/Class_Inheritance) benutzt hat, ist das nicht ganz einfach. Brauchen wir keine eigenen Loadouts, so können wir diese Seite komplett überspringen.
 
 Im Folgenden wollen wir beispielhaft *Polizei* Loadouts erstellen. Alle verwendeten Namen können analog zu den Beispielen für die eigenen Loadouts frei gewählt werden.
 
@@ -21,8 +21,6 @@ Für alle weiteren Loadouts wird genauso verfahren. Falls wir später zum Beispi
 ```
 
 Damit sind wir mit der *userloadouts.hpp* fertig, speichern und schließen sie, und öffnen die Datei *Polizei.hpp*.
-
-***
 
 
 ## Optionale Gegenstände
