@@ -1,3 +1,5 @@
+# ACHTUNG: SEITE IST VERALTET
+
 Im Ordner *loadouts* sind alle Loadouts für alle verfügbaren Parteien gespeichert.  
 Im folgenden wird beispielhaft beschrieben, wie man ein *Polizei* Loadout erstellen kann. Alle verwendeten Namen können analog zu den Beispielen für die eigenen Loadouts frei gewählt werden.
 
