@@ -8,7 +8,6 @@ Gruppe Adler Coop Template
 * [[Updates]]
 * [[Texteditor]]
 * [[Headless vs. Caching]]
-* [[eigene Loadouts]]
 
 ### [[Anleitung]]
 * [[Installation]]
