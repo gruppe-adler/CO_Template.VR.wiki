@@ -41,7 +41,7 @@ Es geht hier nicht darum, ob wir diese Gegenstände selbst verwenden wollen, son
 
 Für Vanilla Nightvision würden wir also das Folgende schreiben:
 
-```
+```sqf
 #ifdef NIGHTVISION
   #define NVITEM "NVGoggles"
 #else
@@ -50,14 +50,14 @@ Für Vanilla Nightvision würden wir also das Folgende schreiben:
 ```
 
 ## Loadoutkürzel
-In Zeile 26 verändern wir jetzt den Eintrag *LOADOUTNAME* zu einem Kürzel, das zu unserer Loadoutkategorie passt (z.B. Police). Dieser Name ist der, der in der [loadouts.sqf](https://github.com/gruppe-adler/CO_Template.VR/wiki/loadouts.sqf#parteien) von Benutzer ausgewählt wird.
+In Zeile 25 verändern wir jetzt den Eintrag *LOADOUTNAME* zu einem Kürzel, das zu unserer Loadoutkategorie passt (z.B. Police). Dieser Name ist der, der in der [loadouts.sqf](https://github.com/gruppe-adler/CO_Template.VR/wiki/loadouts.sqf#parteien) von Benutzer ausgewählt wird.
 
-```
+```sqf
 class Police {
 ```
 
-## AllPlayable
-Direkt darunter finden wir die Klasse *AllPlayable*. In dieser Klasse ist festgelegt, welche Ausrüstung zunächst *alle* spielbaren Einheiten erhalten sollen. Die Klassennamen der einzelnen Gegenstände tragen wir zwischen den Anführungszeichen ein, oder lassen Sie leer, wenn dieser Typ Gegenstand nicht vergeben werden soll. Achtung, die großgeschriebenen Einträge *LLITEM, SUPPRESSORITEM, NVITEM* lassen wir unberührt.
+## AllUnits
+Direkt darunter finden wir die Klasse *AllUnits*. In dieser Klasse ist festgelegt, welche Ausrüstung zunächst *alle*  Einheiten erhalten sollen. Die Klassennamen der einzelnen Gegenstände tragen wir zwischen den Anführungszeichen ein, oder lassen Sie leer, wenn dieser Typ Gegenstand nicht vergeben werden soll. Achtung, alle Einträge mit *LLITEM, SUPPRESSORITEM, NVITEM* lassen wir unberührt.
 
 |                          |                         | 
 |--------------------------|-------------------------| 
@@ -66,7 +66,7 @@ Direkt darunter finden wir die Klasse *AllPlayable*. In dieser Klasse ist festge
 | backpack                 | Rucksack                | 
 | headgear                 | Helm / Hut              | 
 | primaryWeapon            | Primärwaffe / Gewehr    | 
-| primaryWeaponAttachments | Primärwaffen-Anbauteile | 
+| primaryWeaponOptics      | Primärwaffen-Visier     | 
 | handgunWeapon            | Sekundärwaffe / Pistole | 
 | binoculars               | Fernglass               | 
 | map                      | Karte                   | 
@@ -75,27 +75,28 @@ Direkt darunter finden wir die Klasse *AllPlayable*. In dieser Klasse ist festge
 | gps                      | GPS                     | 
 | radio                    | Funkgerät               | 
 
+
 Beispiel:
-```
-  class AllPlayable {
+```sqf
+  class AllUnits{
     uniform = "ARC_GER_Flecktarn_Uniform";
     vest = "ARC_GER_Flecktarn_Plate_Carrier";
     ...
 ```
 
 ## Type
-In der Klasse *Type* werden jetzt die Feinheiten für die einzelnen Soldatenklassen definiert. Jeder hier gelistete Einheitentyp hat bereits *alle* Gegenstände, die wir ihm in der *AllPlayable* Klasse gegeben haben. Weiterhin erben alle Einheiten vom normalen Rifleman *B_Soldier_F*. Das bedeutet alles, was wir dem Rifleman geben, erhalten auch alle anderen Einheiten sofern wir die Einträge nicht überschreiben.
+In der Klasse *Type* werden jetzt die Feinheiten für die einzelnen Soldatenklassen definiert. Jeder hier gelistete Einheitentyp hat bereits *alle* Gegenstände, die wir ihm in der *AllUnits* Klasse gegeben haben. Weiterhin erben alle Einheiten vom normalen Rifleman *Soldier_F*. Das bedeutet alles, was wir dem Rifleman geben, erhalten auch alle anderen Einheiten sofern wir die Einträge nicht überschreiben.
 
-Beispiel: Der Autorifleman überschreibt die Primärwaffe, die er aus der Klasse *AllPlayable* erbt, mit dem MG *arifle_SPAR_02_blk_F*. Außerdem überschreibt er den Rucksack, den er vom Rifleman erbt mit dem *ARC_GER_Backpack_Flecktarn*. Er hat aber weiterhin die gleiche Uniform, Weste, etc. wie alle anderen spielbaren Einheiten.
+Beispiel: Der Autorifleman überschreibt die Primärwaffe, die er aus der Klasse *AllUnits* erbt, mit dem MG *arifle_SPAR_02_blk_F*. Außerdem überschreibt er den Rucksack, den er vom Rifleman erbt mit dem *ARC_GER_Backpack_Flecktarn*. Er hat aber weiterhin die gleiche Uniform, Weste, etc. wie alle anderen spielbaren Einheiten.
  
-```
+```sqf
 //Rifleman
-class B_Soldier_F {
+class Soldier_F {
   backpack = "ARC_GER_Kitbag_compact_Flecktarn";
 };
 
 //Autorifleman
-class B_soldier_AR_F: B_Soldier_F {
+class soldier_AR_F: Soldier_F {
   primaryWeapon = "arifle_SPAR_02_blk_F";
   backpack = "ARC_GER_Backpack_Flecktarn";
 };
@@ -108,7 +109,7 @@ In der Klasse *Rank* wird Sonderloadout abhängig vom Rang der Einheit festgeleg
 In den Einträgen `addItemsToUniform`, `addItemsToVest` und `addItemsToBackpack` werden die Gegenstände definiert, die in das Inventar des jeweiligen Kleidungsstückes gesteckt werden. Über das Makro *LIST_N* können mehrere Gegenstände des gleichen Typs hinzugefügt werden. Achtung: Das Makro geht nur von 2 bis 20. Die Einträge werden durch Kommata getrennt. Hinter dem letzten Eintrag steht kein Komma.
 
 Beispiel: Wir fügen dem Backpack eine Rauchgranate und 30 Bandagen hinzu.
-```
+```sqf
 addItemsToBackpack[] = {
   "SmokeShell",
   LIST_20("ACE_fieldDressing"),
