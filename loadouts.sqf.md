@@ -36,11 +36,8 @@ zu
 #define SUPPRESSORS
 ```
 
-## Eigene Loadouts
-Eigene Loadouts können im Ordner *node_modules\grad-factions\factions* festgelegt werden - es ist allerdings etwas Vorwissen erforderlich. Mehr dazu auf der Seite [[eigene Loadouts]]. Neu erstellte Loadouts nehmen wir gerne ins Template auf, dann haben alle etwas davon.
-
 ***
 
-Jetzt schauen wir uns unser eigenes Init-Skript an.
+Wie man eigene loadouts erstellt sehen wir im nächsten Schritt.
 
-[![](http://i.imgur.com/G0ZmvsF.png)](userInit.sqf)
+[![](http://i.imgur.com/G0ZmvsF.png)](userloadouts.hpp)
