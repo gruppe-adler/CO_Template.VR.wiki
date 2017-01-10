@@ -2,30 +2,30 @@
 
 In *USERSCRIPTS\userloadouts.hpp* können wir eigene Loadouts definieren, die dann in der [loadouts.sqf] auswählbar sind. Wenn man vorher nie [Klassen](https://community.bistudio.com/wiki/Class_Inheritance) benutzt hat, ist das nicht ganz einfach. Brauchen wir keine eigenen Loadouts, so können wir diese Seite komplett überspringen.
 
-***
-
-Im Ordner *loadouts* sind alle Loadouts für alle verfügbaren Parteien gespeichert.  
-Im folgenden wird beispielhaft beschrieben, wie man ein *Polizei* Loadout erstellen kann. Alle verwendeten Namen können analog zu den Beispielen für die eigenen Loadouts frei gewählt werden.
+Im Folgenden wollen wir beispielhaft *Polizei* Loadouts erstellen. Alle verwendeten Namen können analog zu den Beispielen für die eigenen Loadouts frei gewählt werden.
 
 ## GRAD Loadout
 Das verwendete Modul - **Gr**uppe **Ad**ler Loadout - ist ein klassenbasiertes Loadoutsystem, das von [Fusselwurm](https://github.com/Fusselwurm) auf Basis von [A3G Loadout](https://github.com/v-Arma/a3g-loadout) entwickelt wurde.
 Die vollständige Dokumentation mit allen Details zum Loadoutsystem gibt es unter [github/gruppe-adler/grad-loadout](https://github.com/gruppe-adler/grad-loadout) auf Englisch. Wir beschäftigen uns auf dieser Seite aber zunächst nur mit unserem speziellen Anwendungsfall, nämlich Loadouts für unsere Mission zu erstellen.
 
 ## Vorarbeit
-Im Order *loadouts* finden wir mehrere Dateien *TEMPLATE_XXX.hpp*. Um Blufor Loadouts zu erstellen, brauchen wir die Datei *TEMPLATE_BLU.hpp* - die anderen zwei Dateien sind für die anderen zwei Seiten zuständig. Diese Datei kopieren wir und nennen die Kopie um (z.B. *Police.hpp*). Weiterhin im Ordner *loadouts* öffnen wir jetzt die Datei *loadouts.hpp* und tragen in der Klasse *Loadouts* den gerade vergebenen Dateinamen ein (z.B. `#include "Police.hpp"`). Damit sind wir mit der Vorarbeit fertig und können die Datei speichern und schließen.
+Im Ordner *node_modules\grad-factions* finden wir die Datei *TEMPLATE.hpp*. Diese kopieren wir uns in den *USERSCRIPTS* Ordner und benennen sie um zu *Polizei.hpp*. Diese Datei müssen wir jetzt in unsere *userloadouts.hpp* einbinden, indem wir schreiben:
 
+```sqf
+#include "Polizei.hpp"`
 ```
-class Loadouts {
-    baseDelay = 1;
-    handleRadios = 1;
 
-    #include "BW.hpp"
-    #include "US.hpp"
-    #include "RUS.hpp"
-    #include "Rebels.hpp"
-    #include "Police.hpp"
-};
+Für alle weiteren Loadouts wird genauso verfahren. Falls wir später zum Beispiel noch mehr Loadouts für Verbrecher erstellen wollen, würden wir die Datei *Verbrecher.hpp* einfach wie folgt einbinden:
+
+```sqf
+#include "Polizei.hpp"
+#include "Verbrecher.hpp"
 ```
+
+Damit sind wir mit der *userloadouts.hpp* fertig, speichern und schließen sie, und öffnen die Datei *Polizei.hpp*.
+
+***
+
 
 ## Optionale Gegenstände
 Jetzt öffnen wir unsere *Police.hpp* Datei und legen zunächst die optionalen Gegenstände fest, die der Benutzer des Loadouts über die [loadouts.sqf](https://github.com/gruppe-adler/CO_Template.VR/wiki/loadouts.sqf#zusatzoptionen) auswählen kann. Die Einträge *CLASSNAME* müssen durch die Klassennamen der gewählten Gegenstände ersetzt werden. Festgelegt werden:
