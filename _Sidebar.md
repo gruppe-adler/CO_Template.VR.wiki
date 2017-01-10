@@ -19,6 +19,7 @@ Gruppe Adler Coop Template
 * [[radioSettings.sqf]]
 * [[groupSettings.sqf]]
 * [[loadouts.sqf]]
+* [[userloadouts.hpp]]
 * [[userInit.sqf]]
 * [[3DEN-Editor]]
 * [[Module]]
