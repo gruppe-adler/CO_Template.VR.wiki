@@ -1,5 +1,3 @@
-# SEITE IST NICHT AKTUELL!
-
 In *USERSCRIPTS\userloadouts.hpp* können wir eigene Loadouts definieren, die dann in der [loadouts.sqf] auswählbar sind. Wenn man vorher nie [Klassen](https://community.bistudio.com/wiki/Class_Inheritance) benutzt hat, ist das nicht ganz einfach. Brauchen wir keine eigenen Loadouts, so können wir diese Seite komplett überspringen.
 
 Im Folgenden wollen wir beispielhaft *Polizei* Loadouts erstellen. Alle verwendeten Namen können analog zu den Beispielen für die eigenen Loadouts frei gewählt werden.
