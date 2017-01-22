@@ -4,17 +4,18 @@ In *USERSCRIPTS\loadouts.sqf* wird das Standardloadout für die Spieler eingeste
 Im den Einträgen `_loadoutFactionBlu`, `_loadoutFactionOpf` und `_loadoutFactionInd` am Anfang der Datei werden die Loadouts für alle Spielereinheiten von Blufor, Opfor und Independent festgelegt. Es können die folgenden Parteien ausgewählt werden:  
 Beispiel: `_loadoutFactionBlu = "USOCP";`.
 
-| Kürzel      |  Camo                  |
-|-------------|------------------------|
-| "BWFleck"   | Bundeswehr Flecktarn   |
-| "BWTrop"    | Bundeswehr Tropentarn  |
-| "ModerateRebels" | halbzivile Rebellen |
-| "RUFlora"   | RUS MSV Flora          |
-| "RUEMR"     | RUS MSV EMR-Summer     |
-| "Tabliban"  | Taliban (LOP)          |
-| "USOCP"     | US Army OCP            |
-| "USUCP"     | US Army UCP            |
-| "USMPT"     | US Marines MARPAT      |
+| Kürzel           | Camo                  |
+|------------------|-----------------------|
+| "BWFleck"        | Bundeswehr Flecktarn  |
+| "BWTrop"         | Bundeswehr Tropentarn |
+| "ModerateRebels" | halbzivile Rebellen   |
+| "Peshmerga"      | Peschmerga            |
+| "RUFlora"        | RUS MSV Flora         |
+| "RUEMR"          | RUS MSV EMR-Summer    |
+| "Tabliban"       | Taliban (LOP)         |
+| "USOCP"          | US Army OCP           |
+| "USUCP"          | US Army UCP           |
+| "USMPT"          | US Marines MARPAT     |
 
 
 
