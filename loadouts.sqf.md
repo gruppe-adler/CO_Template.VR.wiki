@@ -8,12 +8,15 @@ Beispiel: `_loadoutFactionBlu = "USOCP";`.
 |-------------|------------------------|
 | "BWFleck"   | Bundeswehr Flecktarn   |
 | "BWTrop"    | Bundeswehr Tropentarn  |
+| "ModerateRebels" | halbzivile Rebellen |
+| "RUFlora"   | RUS MSV Flora          |
+| "RUEMR"     | RUS MSV EMR-Summer     |
+| "Tabliban"  | Taliban (LOP)          |
 | "USOCP"     | US Army OCP            |
 | "USUCP"     | US Army UCP            |
 | "USMPT"     | US Marines MARPAT      |
-| "RUFlora"   | RUS MSV Flora          |
-| "RUEMR"     | RUS MSV EMR-Summer     |
-| "ModerateRebels" | halbzivile Rebellen |
+
+
 
 Wenn ein Eintrag leer bleibt, werden für diese Seite keine Loadouts vergeben.  
 Beispiel: `_loadoutFactionOpf = ""`
