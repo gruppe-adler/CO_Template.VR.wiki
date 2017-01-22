@@ -45,7 +45,7 @@ Beispiel:
 ]
 ```
 
-Dem Gruppenführer der Gruppe Alpha wird hier also auf der Shortrange der Kanal 2´auf 117 MHz als Zweitkanal voreingestellt.
+Dem Gruppenführer der Gruppe Alpha wird hier also auf der Shortrange der Kanal 2 auf 117 MHz als Zweitkanal voreingestellt.
 Der Gruppe Bravo wird auf der Longrange zwar kein Zweitkanal voreingestellt, allerdings werden die Kanäle 1, 2 und 4 auf 37.5, 37.6 und 37.8 MHz eingestellt.
 
 ***
