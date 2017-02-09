@@ -40,41 +40,41 @@ SONSTIGES
 
 ***
 
-### Anmeldungen (0/24)
+### Anmeldungen (0/25)
 **Zugtrupp:**
-00 - Zugführer -
-01 - Ass. Zugführer -
-02 - Zugsanitäter -
+01 - Zugführer -
+02 - Ass. Zugführer -
+03 - Zugsanitäter -
 
 **Alpha:**
-03 - Gruppenführer -
-04 - Ass. Gruppenführer -
-05 - Gruppensanitäter -
+04 - Gruppenführer -
+05 - Ass. Gruppenführer -
+06 - Gruppensanitäter -
 
-06 - Truppführer -
-07 - LMG Schütze -
-08 - Schütze (AT) - 
-09 - Ass. LMG Schütze -
+07 - Truppführer -
+08 - LMG Schütze -
+09 - Schütze (AT) - 
+10 - Ass. LMG Schütze -
 
-10 - Truppführer -
-11 - LMG Schütze -
-12 - Schütze (AT) -
-13 - Grenadier -
+11 - Truppführer -
+12 - LMG Schütze -
+13 - Schütze (AT) -
+14 - Grenadier -
 
 **Bravo:**
-14 - Gruppenführer -
-15 - Ass. Gruppenführer -
-16 - Gruppensanitäter -
+15 - Gruppenführer -
+16 - Ass. Gruppenführer -
+17 - Gruppensanitäter -
 
-17 - Truppführer -
-18 - LMG Schütze -
-19 - Schütze (AT) - 
-20 - Ass. LMG Schütze -
+18 - Truppführer -
+19 - LMG Schütze -
+20 - Schütze (AT) - 
+21 - Ass. LMG Schütze -
 
-21 - Truppführer -
-22 - LMG Schütze -
-23 - Schütze (AT) -
-24 - Grenadier -
+22 - Truppführer -
+23 - LMG Schütze -
+24 - Schütze (AT) -
+25 - Grenadier -
 
 **Ungeslottet:**
 (-)
