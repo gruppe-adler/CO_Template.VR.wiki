@@ -1,4 +1,5 @@
 ## Gruppe Adler Coop Template
+Das Wiki für das neue Coop Template (Pre-Release) findet man [hier](https://github.com/McDiod/CO_Template.VR/wiki).
 
 Ziel dieser Vorlage ist es, eine standardisierte Plattform für unsere Coop Missionen zu bieten und dem Missionsersteller den Großteil der Voreinstellungsarbeit abzunehmen.
 
