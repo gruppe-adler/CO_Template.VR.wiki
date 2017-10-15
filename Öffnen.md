@@ -1,4 +1,4 @@
-Wir bearbeiten die Mission direkt im Multiplayermodus, um uns das Exportieren sowie etwaige Singleplayerfehler beim Testen zu ersparen. 
+Wir bearbeiten die Mission direkt im Multiplayermodus, um uns das Exportieren sowie etwaige Singleplayerfehler beim Testen zu ersparen.
 
 ***
 Im Hauptmenü klicken wir auf *Multiplayer* und dann auf *Quick Play*:
@@ -26,8 +26,4 @@ Dann klicken wir ganz unten rechts auf *3D Editor* und öffnen damit die Mission
 ![](http://i.imgur.com/S5LtPCh.png)
 
 ***
-Im Editor können wir jetzt jederzeit die Mission direkt im Multiplayermodus starten, um sie zu testen. Wir hosten damit einen lokalen Multiplayerserver, dem wir sogar mit einer zweiten Arma Instanz unter der IP `127.0.0.1` beitreten können. 
-
-Schauen wir uns jetzt die Module an.
-
-[![](http://i.imgur.com/G0ZmvsF.png)](Module)
+Im Editor können wir jetzt jederzeit die Mission direkt im Multiplayermodus starten, um sie zu testen. Wir hosten damit einen lokalen Multiplayerserver, dem wir sogar mit einer zweiten Arma Instanz unter der IP `127.0.0.1` beitreten können.

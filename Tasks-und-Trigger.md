@@ -8,7 +8,7 @@ Diese Kette kann man beliebig lange fortführen und die Spieler so durch die Mis
 ![](http://i.imgur.com/NIjjbpZ.png)
 
 ## Trigger
-Einige der hier beschriebenen Trigger prüfen den Status der mit ihnen synchronisierten Objekte. Weitere Objekte können mit `Rechtsklick --> Connect --> Sync to` mit den Triggern synchronisiert werden. 
+Einige der hier beschriebenen Trigger prüfen den Status der mit ihnen synchronisierten Objekte. Weitere Objekte können mit `Rechtsklick --> Connect --> Sync to` mit den Triggern synchronisiert werden.
 
 ### "Gebiet eingenommen"
 Der "Seized By" Trigger löst aus, sobald BLUFOR das eingeschlossene Gebiet effektiv kontrolliert. Es können also noch Gegner am Leben sein, BLUFOR hat aber die Übermacht. Die Übermacht wird vom Spiel nicht nur nach Anzahl der präsenten Kräfte ausgewertet, sondern auch nach Stärke. BLUFOR kann zum Beispiel das Gebiet mit *einem* Kampfpanzer kontrollieren, wenn noch *fünf* gegnerische Soldaten im Gebiet sind.
@@ -38,9 +38,3 @@ Dieser Trigger löst aus, wenn alle synchronisierten Einheiten getötet oder mit
 Dieser Trigger löst aus, wenn alle synchronisierten Einheiten getötet oder in den Triggerbereich wurden. In diesem Beispiel werden die gleichen Einheiten wie im "gefangen genommen" Trigger verwendet. Der Trigger funktioniert aber auch eigenständig. Das *Condition* Feld:
 
 `{!(_x in thisList) && alive _x} count (synchronizedObjects thisTrigger) == 0`
-
-***
-
-Wir wissen jetzt alles, was es über das Template zu wissen gibt. Wenn wir unsere Mission fertig gebaut haben, machen wir uns daran, sie auf den Gruppe-Adler Server zu laden.
-
-[![](http://i.imgur.com/G0ZmvsF.png)](Hochladen)

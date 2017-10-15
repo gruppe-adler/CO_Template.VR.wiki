@@ -1,4 +1,4 @@
-In USERSCRIPTS\briefing.sqf wird der Text für die Briefingeinträge, die im Spiel auf der Karte zu lesen sind, festgelegt.
+In *USER\briefing.sqf* wird der Text für die Briefingeinträge, die im Spiel auf der Karte zu lesen sind, festgelegt.
 
 Das Template erstellt automatisch die hier angegebenen Einträge als Briefing für alle Spieler. Soll ein Eintrag nicht erstellt werden, muss der Text zwischen den jeweiligen Anführungszeichen gelöscht werden. Beispiel: `_auftrag = "";`.
 
@@ -60,9 +60,3 @@ Links
 `<marker name='MEINMARKER'>Text</marker>`
 
 Erzeugt einen klickbaren Link zu einem Marker. Als Parameter wird hier der Variablenname eines Markers eingegeben. Klickt man auf den Link, so bewegt sich der Kartenausschnitt animiert zur Position des angegebenen Markers.
-
-***
-
-Weiter geht's mit der limitedArsenalItems.sqf.
-
-[![](http://i.imgur.com/G0ZmvsF.png)](limitedArsenalItems.sqf)
