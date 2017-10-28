@@ -1,5 +1,10 @@
 In *USER\garbageCollector.hpp* werden die Einstellungen für den automatische Müllsammeldienst festgelegt, der Leichen und Wracks vom Spielfeld löscht.
 
+## allgemeine Einstellungen
+
+Einstellung       | Effekt
+------------------|---------------------------------------------------------------------------------------------
+minPlayerDistance | Number - Mindestabstand zu allen Spielern, ab der Leichen oder Wracks gelöscht werden dürfen
 
 ## Corpse Manager
 Räumt Leichen auf. Alle Zeitwerte in Sekunden.
