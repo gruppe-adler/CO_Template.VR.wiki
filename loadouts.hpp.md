@@ -19,17 +19,8 @@ loadoutFactionInd = "BWFleck";
 
 ## Verfügbare Loadouts
 
-Kürzel   | Loadouts
----------|-----------------------------
-BwFleck  | Bundeswehr Flecktarn
-BwTrop   | Bundeswehr Tropentarn
-RuFlora  | Russian MSV Flora
-RuEMR    | Russian MSV EMR-Summer
-UsOCP    | US Army OCP
-UsUCP    | US Army UCP
-UsMPT    | US Marines MARPAT
-SOGBlack | CIA Special Operations Group
-
+Die derzeit verfügbaren Loadouts sind hier nachzulesen:  
+https://github.com/gruppe-adler/grad-factions#available-loadouts
 
 ## Zusatzoptionen
 Die darauf folgenden Einträge legen für die oben ausgewählte Partei zusätzliche Loadoutoptionen fest. Sie sind standardmäßig auskommentiert und damit ausgeschaltet. Um eine Option zu benutzen, müssen wir also die beiden Schrägstriche entfernen.
