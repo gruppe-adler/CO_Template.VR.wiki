@@ -32,7 +32,7 @@ SOGBlack | CIA Special Operations Group
 
 
 ## Zusatzoptionen
-Die darauf folgenden Einträge legen für die oben ausgewählte Partei zusätzliche Loadoutoptionen fest. Sie sind standardmäßig auskommentiert und damit ausgeschaltet. Um eine Option zu benutzen, müssen wir also die beiden Rückstriche entfernen.
+Die darauf folgenden Einträge legen für die oben ausgewählte Partei zusätzliche Loadoutoptionen fest. Sie sind standardmäßig auskommentiert und damit ausgeschaltet. Um eine Option zu benutzen, müssen wir also die beiden Schrägstriche entfernen.
 
 ### Beispiel
 Ich möchte in meiner Mission Nightvision und Schalldämpfer benutzen. Ich ändere also
