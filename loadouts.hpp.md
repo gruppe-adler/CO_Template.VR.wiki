@@ -49,7 +49,7 @@ zu
 ## Loadouts auf andere Faktionen anwenden
 Wie oben beschrieben werden die Loadouts nur auf NATO,CSAT und AAF angewandt. Unterfaktionen wie NATO-Pacific oder CSAT-Pacific bleiben unverändert.
 
-Um trotzdem anderen Einheiten ein Loadout zu geben, müssen wir zunächst die Faktion unserer Einheiten herausfinden. Dazu platzieren wir im Editor eine Einheit der gewünschten Faktion (z.B. *CTRG >> Men (Pacific)*), und gehen über Rechtsklick auf *Find in Config Viewer*. Es öffnet sich der *Splendid Config Viewer* mit dem Config-Eintrag unserer Einheit. Wir scrollen runter zur Eigenschaft *faction*. Dort finden wir für unser Beispiel den Wert `BLU_CTRG_F`.
+Um trotzdem anderen Einheiten ein Loadout zu geben, müssen wir zunächst die Faktion unserer Einheiten herausfinden. Dazu platzieren wir im Editor eine Einheit der gewünschten Faktion (z.B. `CTRG >> Men (Pacific)`), und gehen über Rechtsklick auf *Find in Config Viewer*. Es öffnet sich der *Splendid Config Viewer* mit dem Config-Eintrag unserer Einheit. Wir scrollen runter zur Eigenschaft *faction*. Dort finden wir für unser Beispiel den Wert `BLU_CTRG_F`.
 
 Dieser Faktion wollen wir jetzt unser Bundeswehrloadout zuweisen. Dafür wechseln wir in die [[userInit.sqf]] und fügen den Eintrag
 
