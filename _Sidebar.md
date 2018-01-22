@@ -1,4 +1,4 @@
-![](https://i.imgur.com/hh2s4E2.png)
+![](http://i.imgur.com/NQr8g36.png)
 
 Coop Template
 ===============
