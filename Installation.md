@@ -7,32 +7,35 @@ Das Suffix *VR* sagt dem Spiel, auf welcher Karte die Mission spielt. *VR* steht
 `CO_Template.VR` zu `CO_MeineMission.Sara_dbe1`
 
 ### Maps
-| Map               | Suffix             |
-|-------------------|--------------------|
-| Altis             | Altis              |
-| Chernarus         | Chernarus          |
-| Chern. Sum.       | Chernarus_Summer   |
-| Esseker           | Esseker            |
-| PR Fata           | fata               |
-| Podagorsk         | FDF_Isle1_a        |
-| Ramahdi           | Intro              |
-| Kunduz            | Kunduz             |
-| Lythium           | lythium            |
-| Malden            | Malden             |
-| Namalsk           | namalsk            |
-| Porto             | Porto              |
-| Proving Grounds   | ProvingGrounds_PMC |
-| United Sahrani    | Sara_dbe1          |
-| Shapur            | Shapur_BAF         |
-| Stratis           | Stratis            |
-| Sugar Lake        | SugarLake          |
-| Takistan          | Takistan           |
-| Tanoa             | Tanoa              |
-| Utes              | utes               |
-| Virtual Reality   | VR                 |
-| VT5 Suomi Finland | vt5                |
-| Bystrica          | Woodland_ACR       |
-| Zargabad          | Zargabad           |
+
+| Map                | Suffix             |
+|--------------------|--------------------|
+| Altis              | Altis              |
+| Chernarus          | Chernarus          |
+| Chern. Summer      | Chernarus_Summer   |
+| Chern. Winter      | Chernarus_winter   |
+| Esseker            | Esseker            |
+| PR Fata            | fata               |
+| Podagorsk          | FDF_Isle1_a        |
+| Prei Khmaoch Luong | prei_khmaoch_luong |
+| Ramahdi            | Intro              |
+| Kunduz             | Kunduz             |
+| Lythium            | lythium            |
+| Malden             | Malden             |
+| Namalsk            | namalsk            |
+| Porto              | Porto              |
+| Proving Grounds    | ProvingGrounds_PMC |
+| United Sahrani     | Sara_dbe1          |
+| Shapur             | Shapur_BAF         |
+| Stratis            | Stratis            |
+| Sugar Lake         | SugarLake          |
+| Takistan           | Takistan           |
+| Tanoa              | Tanoa              |
+| Utes               | utes               |
+| Virtual Reality    | VR                 |
+| VT5 Suomi Finland  | vt5                |
+| Bystrica           | Woodland_ACR       |
+| Zargabad           | Zargabad           |
 
 ***
 
