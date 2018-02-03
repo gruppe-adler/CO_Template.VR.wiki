@@ -32,6 +32,10 @@ Selbstplatzierte Spielereinheiten sollten wir ebenfalls mit dem Modul synchronis
 
 
 ## virtueller Zeus und Spectator
-Weiter unten rechts auf der Karte sehen wir einige Zeuseinheiten, Spectatoreinheiten und die dazugehörigen Module. Diese Einheiten dürfen sich nicht im Wasser befinden! Sie geben sonst das ganze Spiel über Ertrinken-Geräusche von sich.
+Weiter unten rechts auf der Karte sehen wir einige Zeuseinheiten, Spectatoreinheiten, *Headless-Clients* (HCs) und die dazugehörigen Module. Diese Einheiten dürfen sich nicht im Wasser befinden! Sie geben sonst das ganze Spiel über Ertrinken-Geräusche von sich.
 
-![](http://i.imgur.com/3rt5QeK.png)
+Die HC Einheiten erlauben drei HCs an unserer Mission teilzunehmen und verteilen automatisch die KI-Einheiten auf diese. Wenn keine HCs verbunden sind, ist das System wirkungslos. Es muss also nicht gelöscht werden, wenn ohne HCs gespielt werden soll.
+
+Ob HCs für unsere Mission sinnvoll sind kann ich auf der Seite [[Headless Clients]] nachlesen.
+
+![](https://i.imgur.com/sG6t5aA.jpg)
