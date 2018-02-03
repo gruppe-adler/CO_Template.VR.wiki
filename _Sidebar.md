@@ -30,6 +30,7 @@ Konfiguration
 * [[groupSettings.hpp]]
 * [[loadouts.hpp]]
 * [[missionInfo.hpp]]
+* [[missionSettings.hpp]]
 * [[radioSettings.hpp]]
 * [[respawnSettings.hpp]]
 * [[restrictedArsenal.hpp]]
