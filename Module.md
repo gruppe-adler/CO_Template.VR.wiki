@@ -13,4 +13,4 @@ Mit einem Doppelklick öffnen wir ein Modul. Die Einstellungen entsprechen, so w
 ***
 Das einsame Modul ganz links, sowie die drei Blauen Symbole sind das *Headless-Client* System. Sie erlauben drei *Headless Clients* (HCs) an unserer Mission teilzunehmen und verteilen automatisch die KI-Einheiten auf diese. Wenn keine HCs verbunden sind, ist das System wirkungslos. Es muss also nicht gelöscht werden, wenn ohne HCs gespielt werden soll.
 
-Ob HCs für unsere Mission sinnvoll sind kann ich auf der Seite [[Headless vs. Caching]] nachlesen.
+Ob HCs für unsere Mission sinnvoll sind kann ich auf der Seite [[Headless Clients]] nachlesen.

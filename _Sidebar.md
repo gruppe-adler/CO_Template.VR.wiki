@@ -7,7 +7,7 @@ Coop Template
 * [[Installation]]
 * [[Updates]]
 * [[Texteditor]]
-* [[Headless vs. Caching]]
+* [[Headless Clients]]
 
 Editor
 ===============
