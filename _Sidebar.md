@@ -13,7 +13,7 @@ Editor
 ===============
 
 * [[Mission öffnen|Öffnen]]
-* [[Module]]
+* [[Addon-Einstellungen]]
 * [[Einheiten]]
 * [[Respawning]]
 * [[Tasks und Trigger]]
