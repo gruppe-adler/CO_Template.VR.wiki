@@ -7,6 +7,7 @@ Einstellung       | Effekt
 loadoutFactionBlu | String - Legt Loadouts für NATO Einheiten fest
 loadoutFactionOpf | String - Legt Loadouts für CSAT Einheiten fest
 loadoutFactionInd | String - Legt Loadouts für AAF Einheiten fest
+loadoutFactionCiv | String - Legt Loadouts für Zivilisten fest (CIV_F)
 
 ### Beispiel
 NATO Einheiten erhalten US OCP Loadouts, CSAT Einheiten sind irrelevant/unverändert, AAF Einheiten bekommen Bundeswehr Flecktarn Loadouts.
@@ -22,7 +23,8 @@ loadoutFactionInd = "BWFleck";
 Die derzeit verfügbaren Loadouts sind hier nachzulesen:  
 https://github.com/gruppe-adler/grad-factions#available-loadouts
 
-Achtung, die Medicloadouts sind rangabhängig.
+Achtung, die Medicloadouts sind rangabhängig.  
+Achtung, die grad-factions Loadouts sind nicht mit `loadoutFactionCiv` kompatibel.
 
 ## Zusatzoptionen
 Die darauf folgenden Einträge legen für die oben ausgewählte Partei zusätzliche Loadoutoptionen fest. Sie sind standardmäßig auskommentiert und damit ausgeschaltet. Um eine Option zu benutzen, müssen wir also die beiden Schrägstriche entfernen.
