@@ -2,6 +2,8 @@ In *USER\userloadouts.hpp* können wir eigene Loadouts definieren, die dann in d
 
 Im Folgenden wollen wir beispielhaft *Polizei* Loadouts erstellen. Alle verwendeten Namen können analog zu den Beispielen für die eigenen Loadouts frei gewählt werden.
 
+Sobald wir fertig sind, können wir unsere Loadouts im Spiel mit dem Chatbefehl `#grad-loadout viewer` ansehen und mit `#grad-loadout verify` auf Fehler überprüfen lassen.
+
 ## GRAD Loadout
 
 Das verwendete Modul - **Gr**uppe **Ad**ler Loadout - ist ein klassenbasiertes Loadoutsystem, das von [Fusselwurm](https://github.com/Fusselwurm) auf Basis von [A3G Loadout](https://github.com/v-Arma/a3g-loadout) entwickelt wurde.
