@@ -7,7 +7,7 @@ Den tatsächlichen Namen bekommt eine Gruppe aus den [Editoreinstellungen](Einhe
 
 | Eintrag    | Erklärung                                                                                                                          |
 |:-----------|:-----------------------------------------------------------------------------------------------------------------------------------|
-| groupName  | String - Name der Gruppe, der [im Editor vergeben](https://github.com/McDiod/CO_Template.VR/wiki/Einheiten#gruppen-benennen) wurde |
+| groupName  | String - Name der Gruppe, der [im Editor vergeben](Einheiten#gruppen-benennen) wurde |
 | shortrange | Klasse - Shortrange Einstellungen                                                                                                  |
 | longrange  | Klasse - Longrange Einstellungen                                                                                                   |
 
