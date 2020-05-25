@@ -1,7 +1,7 @@
 Wir sind jetzt also bereit den Spieltagsthread zu eröffnen. Dazu gehen wir im *Einsätze* Unterforum auf *Neues Thema*.
 
 ## Protip
-Um die Mission von den externen Veranstaltungen abzugrenzen, können wir den Adler als Vorschaubild benutzen. Dafür klicken wir, wenn wir den Thread erstellen, auf das ![](http://i.imgur.com/XoRCw6D.png) Symbol. Im Feld *Vorschaubild-URL hier einfügen* und fügen diese Adresse ein: `https://i.imgur.com/gAxnwNp.png`
+Um die Mission von den externen Veranstaltungen abzugrenzen, können wir den Adler als Vorschaubild benutzen. Dafür klicken wir, wenn wir den Thread erstellen, auf das ![](http://i.imgur.com/XoRCw6D.png) Symbol. Im Feld *Vorschaubild-URL hier einfügen* und fügen diese Adresse ein: `https://forum.gruppe-adler.de/assets/uploads/system/site-logo.png`
 
 ## Vorlage
 Der Missionsthread sollte der Vorlage folgen. Diese ist hier zu finden:
