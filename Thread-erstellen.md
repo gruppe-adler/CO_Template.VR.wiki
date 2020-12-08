@@ -1,48 +1,15 @@
 Wir sind jetzt also bereit den Spieltagsthread zu eröffnen. Dazu gehen wir im *Einsätze* Unterforum auf *Neues Thema*.
 
 ## Protip
-Um die Mission von den externen Veranstaltungen abzugrenzen, können wir den Adler als Vorschaubild benutzen. Dafür klicken wir, wenn wir den Thread erstellen, auf das ![](http://i.imgur.com/XoRCw6D.png) Symbol. Im Feld *Vorschaubild-URL hier einfügen* und fügen diese Adresse ein: `https://i.imgur.com/gAxnwNp.png`
+Um die Mission von den externen Veranstaltungen abzugrenzen, können wir den Adler als Vorschaubild benutzen. Dafür klicken wir, wenn wir den Thread erstellen, auf das ![](http://i.imgur.com/XoRCw6D.png) Symbol. Im Feld *Vorschaubild-URL hier einfügen* und fügen diese Adresse ein: `https://forum.gruppe-adler.de/assets/uploads/system/site-logo.png`
 
 ## Vorlage
-Wie genau der Thread aussehen soll können wir natürlich selbst entscheiden. Hier ist eine fertig formatierte Vorlage, an der wir uns orientieren können. Alle zu ersetzenden Einträge sind in Großbuchstaben.
+Der Missionsthread sollte der Vorlage folgen. Diese ist hier zu finden:
+https://gist.github.com/nomisum/6e8e715df34e54ce9f728d0dff10bfb7
 
-Weitere Informationen zum Inhalt auf [Wikipedia: Militärischer Befehl](https://de.wikipedia.org/wiki/Milit%C3%A4rischer_Befehl#Befehlsschema).
+Für Adler gibt es den zugehörigen Diskussionsthread hier:
+https://forum.gruppe-adler.de/topic/2464/missionsbeschreibungs-template-erinnerungshilfe
 
-```
-BILD: BANNER
-
-### Kurz-Info
-COOP - PARTEI1 vs. PARTEI2
-Map: MAP
-Permadeath: EIN/AUS
-Loadouts: FEST/VIRTUAL ARSENAL/...
-
-***
-
-### Mission
-#### Lage
-*DATUM - UHRZEIT Ortszeit*
-LAGEBESCHREIBUNG
-
-#### Auftrag
-AUFTRAGSBESCHREIBUNG
-
-#### Durchführung
-DURCHFÜHRUNGSBESCHREIBUNG
-
-#### Einsatzunterstützung
-UNTERSTÜTZUNGSBESCHREIBUNG
-
-***
-
-### Sonstiges
-SONSTIGES
-
-***
-
-### Kartenmaterial
-BILD: KARTE
-```
 
 ## Slotliste einfügen
 *Nachdem* wir den Thread veröffentlicht haben, können wir mit dem

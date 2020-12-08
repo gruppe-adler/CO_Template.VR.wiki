@@ -3,11 +3,11 @@ In *USER\groupSettings.hpp* werden die Funkeinstellungen für Spielergruppen vor
 ## Gruppen definieren
 Eine Gruppe besteht aus einer Klasse, in der der Name der Gruppe (optional), sowie die Shortrange und Longrange Einstellungen als Unterklassen definiert sind.
 
-Den tatsächlichen Namen bekommt eine Gruppe aus den [Editoreinstellungen](https://github.com/McDiod/CO_Template.VR/wiki/Einheiten#gruppen-benennen). Der Eintrag `groupName` muss dem Namen aus dem Editor exakt entsprechen.
+Den tatsächlichen Namen bekommt eine Gruppe aus den [Editoreinstellungen](Einheiten#gruppen-benennen). Der Eintrag `groupName` muss dem Namen aus dem Editor exakt entsprechen.
 
 | Eintrag    | Erklärung                                                                                                                          |
 |:-----------|:-----------------------------------------------------------------------------------------------------------------------------------|
-| groupName  | String - Name der Gruppe, der [im Editor vergeben](https://github.com/McDiod/CO_Template.VR/wiki/Einheiten#gruppen-benennen) wurde |
+| groupName  | String - Name der Gruppe, der [im Editor vergeben](Einheiten#gruppen-benennen) wurde |
 | shortrange | Klasse - Shortrange Einstellungen                                                                                                  |
 | longrange  | Klasse - Longrange Einstellungen                                                                                                   |
 

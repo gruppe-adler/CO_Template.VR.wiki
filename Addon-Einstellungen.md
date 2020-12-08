@@ -8,7 +8,7 @@ Mit einem Klick auf *Settings* und *Addon Options* öffnen wir die Addon Einstel
 
 ***
 
-Im jetzt geöffneten Fenster *Game Options* sind die Einstellungen für jede Addon-Komponente festgelegt, die dieses System unterstützt. Hier ist es wichtig im *Mission* Reiter zu bleiben. Im *Addon* Dropdown wählen wir zunächst eine gewünschte Komponente aus. Danach legen wir die Einstellungen nach unseren wünschen fest. Die Checkbox *Overwrite Clients* muss dann aktiviert sein, wenn die Spieler nicht ihre eigenen Einstellungen festlegen können sollen.
+Im jetzt geöffneten Fenster *Game Options* sind die Einstellungen für jede Addon-Komponente festgelegt, die dieses System unterstützt. Hier ist es wichtig im *Mission* Reiter zu bleiben. Im *Addon* Dropdown wählen wir zunächst eine gewünschte Komponente aus. Danach legen wir die Einstellungen fest. Die Checkbox *Overwrite Clients* muss dann aktiviert sein, wenn die Spieler nicht ihre eigenen Einstellungen festlegen können sollen.
 
 So sind im folgenden Bild beispielsweise die Einstellungen für das Shacktac-HUD aufgeführt. Die Spieler können hier alle Einstellungen selbst bestimmen, außer *Icon Occlusion* und *No Squad Bar*. So ist gewährleistet, dass alle Spieler es im Spiel gleichermaßen schwierig haben.
 
