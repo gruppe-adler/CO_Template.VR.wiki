@@ -39,6 +39,7 @@ Konfiguration
 * [[userFortifications.hpp]]
 * [[userFunctions.hpp]]
 * [[userInit.sqf]]
+* [[userIntro.sqf]]
 * [[userLoadouts.hpp]]
 * [[userNotifications.hpp]]
 * [[userParams.hpp]]
