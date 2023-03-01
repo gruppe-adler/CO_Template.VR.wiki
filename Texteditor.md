@@ -1,11 +1,5 @@
 Wir können unsere Skriptdateien natürlich auch mit dem Windows eigenen Editor bearbeiten. Auf dauer ist ein spezialisierter Editor aber schneller und komfortabler. Für die hier vorgestellten Editoren gibt es jeweils ein SQF-Paket, um für die Arma Skriptsprache eine Syntaxhervorhebung zu bekommen.
 
-## [Atom](https://atom.io/)
-
-[Github Desktop](https://desktop.github.com/) integrierter Texteditor. Nützliche Addons:
-* [SQF Paket](https://atom.io/packages/language-arma-atom)
-* [Minimap](https://atom.io/packages/minimap)
-
 ## [Sublime](https://www.sublimetext.com/)
 
 Shareware. Verarbeitet große Dateien besser als Atom. Schnellere Suche. Minimap integriert. Nützliche Addons:
