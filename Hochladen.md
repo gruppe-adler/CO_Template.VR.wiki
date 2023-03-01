@@ -14,7 +14,7 @@ Mit einem Rechtklick auf unseren Missionsordner können wir über den neuen Kont
 ## Mission hochladen
 Als nicht-Adler können wir eine Mission beitragen, indem wir sie einem der Adler zur kurzen Prüfung und zum Hochladen senden.
 
-### http://arma.gruppe-adler.de/
+### https://arma.gruppe-adler.de/
 Mit unserem Zugang für das Arma Admin webinterface können wir über den Reiter *Missions* im rechtsseitigen Widget *Upload Mission* unsere Mission hochladen. Die Mission ist dann auf allen Adlerservern verfügbar und kann ausgewählt werden, indem wir uns zunächst als Admin einloggen und dann den `#missions` Befehl benutzen.
 
 ### Teamspeak (VERALTET)
