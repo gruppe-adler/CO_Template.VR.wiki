@@ -1,7 +1,7 @@
 In *USER\radioSettings.hpp* werden Funknetze definiert.
 
 ## Netz definieren
-Ein Netz besteht aus einer Klasse, in der die Eigenschaften des Netzes definiert sind. Der Klassenname *muss* dem Schema *netN* folgen, wobei die Zahl mit der Kanalnummer der Funkgeräte korrespondiert. Ein Netz benötigt mindestens eine Frequenz und kann zusätzlich einen Namen bekommen. Ein Netz  Netze mit Namen werden am Kartenrand vermerkt.
+Ein Netz besteht aus einer Klasse, in der die Eigenschaften des Netzes definiert sind. Der Klassenname *muss* dem Schema *netN* folgen, wobei die Zahl mit der Kanalnummer der Funkgeräte korrespondiert. Ein Netz benötigt mindestens eine Frequenz und kann zusätzlich einen Namen bekommen. Netze mit Namen werden am Kartenrand vermerkt.
 
 Netze können ausgelassen werden und die Reihenfolge ist egal. Es kann bei der Frequenz maximal eine Nachkommastelle angegeben werden. Es können unendlich viele Netze definiert werden, die dann über die [[groupSettings.hpp]] verteilt werden können.
 
